@@ -1,0 +1,30 @@
+[
+  {
+    "archive": "AH90-TP-Antenna-Files.zip",
+    "file": "AH90-TP.ant",
+    "manufacturer": "RFElements",
+    "category": "AsymmetricalHorn",
+    "model": "AH90-TP",
+    "polarization": "UNSPECIFIED",
+    "format": ".ant",
+    "bytes": 9949,
+    "sha256": "0217588e42473c6a19ffe128a28e656091ea6ad251f9212db303b9d8f127491f",
+    "issue": "unexpected_sample_count",
+    "count": 719,
+    "expected": 720
+  },
+  {
+    "archive": "HG3-TP-A90-V2-Antenna-File.zip",
+    "file": "HG3-TP-A90-V2.ant",
+    "manufacturer": "RFElements",
+    "category": "AsymmetricalHorn",
+    "model": "HG3-TP-A90-V2",
+    "polarization": "UNSPECIFIED",
+    "format": ".ant",
+    "bytes": 9949,
+    "sha256": "0217588e42473c6a19ffe128a28e656091ea6ad251f9212db303b9d8f127491f",
+    "issue": "unexpected_sample_count",
+    "count": 719,
+    "expected": 720
+  }
+]

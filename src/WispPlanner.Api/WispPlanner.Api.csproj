@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>64c261ce-a81c-4b44-b0e4-31e6407393c1</UserSecretsId>
+    <Authors>Arda Baran</Authors>
+    <Company>Arda Baran</Company>
+    <Copyright>Copyright © 2026 Arda Baran</Copyright>
+    <Product>WispPlanner</Product>
+    <Description>A geospatial WISP network planning and optimization platform for automated POP discovery, parallel line-of-sight analysis, sector optimization, and RF antenna optimization. Developed by Arda Baran.</Description>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NetTopologySuite.IO.GeoJSON" Version="4.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WispPlanner.Application\WispPlanner.Application.csproj" />
+    <ProjectReference Include="..\WispPlanner.Domain\WispPlanner.Domain.csproj" />
+    <ProjectReference Include="..\WispPlanner.Infrastructure\WispPlanner.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\images\" />
+  </ItemGroup>
+
+</Project>

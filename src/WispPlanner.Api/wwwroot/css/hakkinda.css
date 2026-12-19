@@ -1,0 +1,576 @@
+﻿
+/* =====================================================
+   WISPPLANNER - HAKKINDA SAYFASI
+   DARK NAVY GIS DASHBOARD
+===================================================== */
+
+/* =====================================================
+   WORKSPACE
+===================================================== */
+
+#hakkindaWorkspace {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background: #081426;
+    color: #edf5ff;
+    box-sizing: border-box;
+}
+
+    #hakkindaWorkspace[hidden] {
+        display: none !important;
+    }
+
+    #hakkindaWorkspace *,
+    #hakkindaWorkspace *::before,
+    #hakkindaWorkspace *::after {
+        box-sizing: border-box;
+    }
+
+
+    /* =====================================================
+   CONTAINER
+===================================================== */
+
+    #hakkindaWorkspace .about-container {
+        width: 100%;
+        max-width: 1600px;
+        margin: 0 auto;
+        padding: 0 22px 24px;
+    }
+
+
+    /* =====================================================
+   PAGE HEADER
+===================================================== */
+
+    #hakkindaWorkspace .about-page-header {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 22px 4px;
+        margin-bottom: 16px;
+        border-bottom: 1px solid #244466;
+    }
+
+    #hakkindaWorkspace .about-page-header-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        color: #36b9ff;
+        font-size: 34px;
+        font-weight: 700;
+    }
+
+    #hakkindaWorkspace .about-page-header-text h1 {
+        margin: 0 0 5px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #f4f8ff;
+    }
+
+    #hakkindaWorkspace .about-page-header-text p {
+        margin: 0;
+        font-size: 13px;
+        color: #9cb5d3;
+    }
+
+
+    /* =====================================================
+   HERO BANNER
+===================================================== */
+
+    #hakkindaWorkspace .about-hero {
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 28px;
+        min-height: 175px;
+        padding: 28px 40px;
+        margin-bottom: 16px;
+        overflow: hidden;
+        border: 1px solid #285484;
+        border-radius: 12px;
+        background: radial-gradient( circle at 85% 20%, rgba(0, 140, 255, 0.20), transparent 40% ), linear-gradient( 115deg, #0c1c34 0%, #102c50 65%, #0c3563 100% );
+    }
+
+    #hakkindaWorkspace .about-hero-logo {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 105px;
+        height: 105px;
+        flex-shrink: 0;
+        border-radius: 22px;
+        background: linear-gradient( 145deg, #1559d2, #112d7e );
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+        color: #7bd8ff;
+        font-size: 68px;
+    }
+
+    #hakkindaWorkspace .about-hero-content {
+        position: relative;
+        z-index: 2;
+    }
+
+        #hakkindaWorkspace .about-hero-content h2 {
+            margin: 0 0 8px;
+            font-size: 34px;
+            font-weight: 750;
+            letter-spacing: -0.5px;
+            color: #fff;
+        }
+
+        #hakkindaWorkspace .about-hero-content p {
+            max-width: 470px;
+            margin: 0 0 14px;
+            color: #d0e3f8;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+    #hakkindaWorkspace .about-version-badge {
+        display: inline-block;
+        padding: 6px 14px;
+        border: 1px solid #2858b8;
+        border-radius: 20px;
+        background: #143b8b;
+        color: #66c8ff;
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+
+    /* =====================================================
+   HERO DECORATION
+===================================================== */
+
+    #hakkindaWorkspace .about-hero-decoration {
+        position: absolute;
+        right: 8%;
+        top: 50%;
+        width: 180px;
+        height: 180px;
+        transform: translateY(-50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+    }
+
+    #hakkindaWorkspace .about-signal {
+        position: absolute;
+        border: 2px solid rgba(28, 174, 255, 0.50);
+        border-radius: 50%;
+    }
+
+    #hakkindaWorkspace .signal-one {
+        width: 80px;
+        height: 80px;
+    }
+
+    #hakkindaWorkspace .signal-two {
+        width: 130px;
+        height: 130px;
+        opacity: 0.7;
+    }
+
+    #hakkindaWorkspace .signal-three {
+        width: 180px;
+        height: 180px;
+        opacity: 0.4;
+    }
+
+    #hakkindaWorkspace .about-tower {
+        position: relative;
+        z-index: 1;
+        color: #38bfff;
+        font-size: 65px;
+        text-shadow: 0 0 20px #0c8aff;
+    }
+
+
+    /* =====================================================
+   GRID LAYOUTS
+===================================================== */
+
+    #hakkindaWorkspace .about-main-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.35fr);
+        gap: 16px;
+        margin-bottom: 16px;
+        align-items: stretch;
+    }
+
+    #hakkindaWorkspace .about-secondary-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+        gap: 16px;
+        margin-bottom: 16px;
+        align-items: stretch;
+    }
+
+
+    /* =====================================================
+   CARDS
+===================================================== */
+
+    #hakkindaWorkspace .about-card {
+        min-width: 0;
+        padding: 20px 22px;
+        border: 1px solid #25486f;
+        border-radius: 11px;
+        background: linear-gradient( 145deg, #102541, #0c1d35 );
+        box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    #hakkindaWorkspace .about-card-header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    #hakkindaWorkspace .about-card-icon {
+        color: #34bdff;
+        font-size: 23px;
+        line-height: 1;
+    }
+
+    #hakkindaWorkspace .about-card-header h3 {
+        margin: 0;
+        color: #f4f8ff;
+        font-size: 17px;
+        font-weight: 700;
+    }
+
+
+    /* =====================================================
+   DESCRIPTION
+===================================================== */
+
+    #hakkindaWorkspace .about-description p {
+        margin: 0 0 17px;
+        color: #c5d6eb;
+        font-size: 14px;
+        line-height: 1.85;
+    }
+
+        #hakkindaWorkspace .about-description p:last-child {
+            margin-bottom: 0;
+        }
+
+    #hakkindaWorkspace .about-description strong {
+        color: #fff;
+    }
+
+
+    /* =====================================================
+   FEATURES GRID
+===================================================== */
+
+    #hakkindaWorkspace .about-features-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    #hakkindaWorkspace .about-feature {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        min-width: 0;
+        min-height: 85px;
+        padding: 13px;
+        border: 1px solid #28527d;
+        border-radius: 9px;
+        background: #0c203b;
+        transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+        #hakkindaWorkspace .about-feature:hover {
+            border-color: #3988cc;
+            background: #112b4e;
+        }
+
+    #hakkindaWorkspace .about-feature-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 30px;
+        min-width: 30px;
+        color: #35baff;
+        font-size: 25px;
+    }
+
+    #hakkindaWorkspace .about-feature h4 {
+        margin: 0 0 6px;
+        color: #f0f6ff;
+        font-size: 13px;
+        font-weight: 700;
+    }
+
+    #hakkindaWorkspace .about-feature p {
+        margin: 0;
+        color: #9fb9d7;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+
+    /* =====================================================
+   TECHNOLOGIES
+===================================================== */
+
+    #hakkindaWorkspace .about-tech-list {
+        display: flex;
+        flex-wrap: wrap;
+        align-content: flex-start;
+        gap: 10px;
+    }
+
+    #hakkindaWorkspace .about-tech-tag {
+        display: inline-flex;
+        align-items: center;
+        padding: 9px 15px;
+        border: 1px solid #2b5988;
+        border-radius: 9px;
+        background: linear-gradient( 135deg, #15365a, #102945 );
+        color: #e3efff;
+        font-size: 12px;
+        font-weight: 600;
+        transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+        #hakkindaWorkspace .about-tech-tag:hover {
+            border-color: #43a5ed;
+            transform: translateY(-2px);
+        }
+
+
+    /* =====================================================
+   TECHNICAL INFORMATION
+===================================================== */
+
+    #hakkindaWorkspace .about-info-table {
+        width: 100%;
+    }
+
+    #hakkindaWorkspace .about-info-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+        padding: 9px 0;
+        border-bottom: 1px solid #24415e;
+    }
+
+        #hakkindaWorkspace .about-info-row:last-child {
+            border-bottom: none;
+        }
+
+        #hakkindaWorkspace .about-info-row span {
+            color: #a9bfd9;
+            font-size: 12px;
+        }
+
+        #hakkindaWorkspace .about-info-row strong {
+            color: #f0f6ff;
+            font-size: 12px;
+            font-weight: 600;
+            text-align: right;
+            overflow-wrap: anywhere;
+        }
+
+
+    /* =====================================================
+   DEVELOPER
+===================================================== */
+
+    #hakkindaWorkspace .about-developer-card {
+        max-width: 100%;
+        margin-bottom: 16px;
+    }
+
+        #hakkindaWorkspace .about-developer-card
+        .about-card-header {
+            margin-bottom: 12px;
+        }
+
+    #hakkindaWorkspace .about-developer-content {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+
+    #hakkindaWorkspace .about-developer-avatar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 58px;
+        height: 58px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: linear-gradient( 135deg, #1556d0, #15327b );
+        border: 1px solid #3268c5;
+        color: #fff;
+        font-size: 20px;
+        font-weight: 800;
+    }
+
+    #hakkindaWorkspace .about-developer-info h4 {
+        margin: 0 0 6px;
+        color: #fff;
+        font-size: 18px;
+        font-weight: 700;
+    }
+
+    #hakkindaWorkspace .about-developer-info p {
+        margin: 0 0 7px;
+        color: #b8cde7;
+        font-size: 13px;
+    }
+
+    #hakkindaWorkspace .about-dot {
+        margin: 0 5px;
+        color: #47baff;
+    }
+
+    #hakkindaWorkspace .about-developer-project {
+        color: #69baff;
+        font-size: 12px;
+    }
+
+
+    /* =====================================================
+   FOOTER
+===================================================== */
+
+    #hakkindaWorkspace .about-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 18px 20px;
+        border: 1px solid #24486f;
+        border-radius: 10px;
+        background: #10243e;
+        color: #9eb8d6;
+        font-size: 12px;
+    }
+
+        #hakkindaWorkspace .about-footer strong {
+            color: #eaf4ff;
+        }
+
+
+/* =====================================================
+   RESPONSIVE - TABLET
+===================================================== */
+
+@media (max-width: 1250px) {
+
+    #hakkindaWorkspace .about-main-grid,
+    #hakkindaWorkspace .about-secondary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #hakkindaWorkspace .about-hero-decoration {
+        right: 3%;
+        opacity: 0.45;
+    }
+}
+
+
+/* =====================================================
+   RESPONSIVE - MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    #hakkindaWorkspace .about-container {
+        padding: 0 12px 18px;
+    }
+
+    #hakkindaWorkspace .about-page-header {
+        padding: 18px 0;
+    }
+
+    #hakkindaWorkspace .about-hero {
+        padding: 22px;
+        gap: 15px;
+    }
+
+    #hakkindaWorkspace .about-hero-logo {
+        width: 65px;
+        height: 65px;
+        font-size: 42px;
+        border-radius: 14px;
+    }
+
+    #hakkindaWorkspace .about-hero-content h2 {
+        font-size: 24px;
+    }
+
+    #hakkindaWorkspace .about-hero-content p {
+        font-size: 12px;
+    }
+
+    #hakkindaWorkspace .about-hero-decoration {
+        display: none;
+    }
+
+    #hakkindaWorkspace .about-card {
+        padding: 17px;
+    }
+
+    #hakkindaWorkspace .about-features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #hakkindaWorkspace .about-developer-content {
+        align-items: flex-start;
+    }
+
+    #hakkindaWorkspace .about-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* =========================================
+   WISPPLANNER - HAKKINDA BANNER
+========================================= */
+
+#hakkindaWorkspace .about-hero-banner {
+    width: 100%;
+    margin-bottom: 16px;
+    overflow: hidden;
+    border: 1px solid #285484;
+    border-radius: 12px;
+    background: #091c34;
+}
+
+#hakkindaWorkspace .about-banner-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 700px) {
+    #hakkindaWorkspace .about-hero-banner {
+        overflow-x: auto;
+    }
+
+    #hakkindaWorkspace .about-banner-image {
+        min-width: 700px;
+    }
+}

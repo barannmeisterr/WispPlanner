@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0</Version>
+    <Authors>Arda Baran</Authors>
+    <Company>Arda Baran</Company>
+    <Product>WispPlanner</Product>
+    <Description>A geospatial WISP network planning and optimization platform for automated POP discovery, parallel line-of-sight analysis, sector optimization, and RF antenna optimization. Developed by Arda Baran.</Description>
+    <Copyright>Copyright © 2026 Arda Baran</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NetTopologySuite" Version="2.5.0" />
+    <PackageReference Include="Npgsql" Version="8.0.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WispPlanner.Domain\WispPlanner.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

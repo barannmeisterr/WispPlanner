@@ -1,0 +1,485 @@
+﻿
+/* ==========================================
+   WISPPLANNER
+   İNTERNET PERFORMANS ANALİZİ
+   POP SITE ANALİZİ İLE UYUMLU KOYU TEMA
+========================================== */
+
+
+/* ==========================================
+   1. TEMA DEĞİŞKENLERİ
+========================================== */
+
+#module-internet-performansi {
+    --perf-bg: #0c172b;
+    --perf-header: #101f38;
+    --perf-card: #172a46;
+    --perf-input: #192d4b;
+    --perf-border: #30425f;
+    --perf-text: #f1f5f9;
+    --perf-muted: #a9bfdc;
+    --perf-blue: #2563eb;
+    --perf-blue-light: #60a5fa;
+    display: none;
+    background: var(--perf-bg);
+    color: var(--perf-text);
+    width: 100%;
+    min-height: 100%;
+    box-sizing: border-box;
+}
+
+
+    /* ==========================================
+   2. ANA PANEL
+========================================== */
+
+    #module-internet-performansi.active {
+        display: flex;
+        flex-direction: column;
+    }
+
+#toolPanel:has(#module-internet-performansi.active) {
+    background: #0c172b;
+    border-color: #30425f;
+}
+
+#module-internet-performansi,
+#module-internet-performansi * {
+    box-sizing: border-box;
+}
+
+
+    /* ==========================================
+   3. PANEL BAŞLIĞI
+========================================== */
+
+    #module-internet-performansi .panel-header {
+        background: var(--perf-header);
+        padding: 20px 16px;
+        border-bottom: 1px solid var(--perf-border);
+    }
+
+        #module-internet-performansi .panel-header h2 {
+            margin: 0;
+            color: #ffffff;
+            font-size: 17px;
+            font-weight: 700;
+            line-height: 1.4;
+        }
+
+        #module-internet-performansi .panel-header p {
+            margin: 7px 0 0;
+            color: #93b4e4;
+            font-size: 12px;
+            line-height: 1.5;
+            opacity: 1;
+        }
+
+
+    /* ==========================================
+   4. PANEL İÇERİĞİ
+========================================== */
+
+    #module-internet-performansi .panel-content {
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+        padding: 16px;
+        background: var(--perf-bg);
+        color: var(--perf-text);
+        min-width: 0;
+    }
+
+.internet-performansi-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+
+/* ==========================================
+   5. FORM ETİKETLERİ
+========================================== */
+
+#module-internet-performansi
+.internet-performansi-panel > label:not(.performans-check) {
+    display: block;
+    margin-top: 7px;
+    color: #f1f5f9;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+
+/* ==========================================
+   6. İLÇE VE METRİK SEÇİMİ
+========================================== */
+
+#module-internet-performansi select {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid #334766;
+    border-radius: 8px;
+    background: var(--perf-input);
+    color: #ffffff;
+    color-scheme: dark;
+    font-size: 12px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    #module-internet-performansi select:hover {
+        border-color: var(--perf-blue-light);
+    }
+
+    #module-internet-performansi select:focus {
+        outline: none;
+        border-color: #3b82f6;
+        box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+    }
+
+    #module-internet-performansi select option {
+        background: #192d4b;
+        color: #ffffff;
+    }
+
+
+/* ==========================================
+   7. KATMAN GÖSTER / GİZLE
+========================================== */
+
+#module-internet-performansi .performans-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+    padding: 12px;
+    border: 1px solid #334766;
+    border-radius: 8px;
+    background: var(--perf-input);
+    color: #e2e8f0;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+    #module-internet-performansi
+    .performans-check input[type="checkbox"] {
+        width: 16px;
+        height: 16px;
+        margin: 0;
+        flex-shrink: 0;
+        accent-color: #3b82f6;
+        cursor: pointer;
+    }
+
+
+/* ==========================================
+   8. YÜKLEME VE DURUM MESAJLARI
+========================================== */
+
+#module-internet-performansi .performans-durum {
+    padding: 12px;
+    margin-top: 4px;
+    border: 1px solid #275eaf;
+    border-radius: 8px;
+    background: #122c51;
+    color: #93c5fd;
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+    #module-internet-performansi .performans-durum.error {
+        border-color: #b91c1c;
+        background: #451a24;
+        color: #fca5a5;
+    }
+
+
+/* ==========================================
+   9. İSTATİSTİK KARTLARI
+========================================== */
+
+#module-internet-performansi
+.performans-istatistikler {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 8px;
+}
+
+#module-internet-performansi .performans-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #334766;
+    border-radius: 10px;
+    background: var(--perf-card);
+    box-shadow: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+    #module-internet-performansi
+    .performans-stat:last-child {
+        grid-column: 1 / -1;
+    }
+
+    #module-internet-performansi .performans-stat:hover {
+        border-color: #3b82f6;
+        background: #1b3354;
+    }
+
+    #module-internet-performansi .performans-stat span {
+        color: var(--perf-muted);
+        font-size: 11px;
+        font-weight: 500;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+    #module-internet-performansi .performans-stat b {
+        color: #ffffff;
+        font-size: 21px;
+        font-weight: 700;
+        line-height: 1.3;
+        font-variant-numeric: tabular-nums;
+    }
+
+
+/* ==========================================
+   10. RENK SKALASI BAŞLIĞI
+========================================== */
+
+#module-internet-performansi
+.performans-section-title {
+    margin-top: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #334766;
+    color: #f8fafc;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* ==========================================
+   11. PERFORMANS RENK SKALASI
+========================================== */
+
+#module-internet-performansi
+#performansRenkSkalasi {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px;
+    border: 1px solid #334766;
+    border-radius: 10px;
+    background: var(--perf-card);
+}
+
+#module-internet-performansi .performans-legend-row {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-height: 22px;
+}
+
+    #module-internet-performansi
+    .performans-legend-row i {
+        display: inline-block;
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 5px;
+    }
+
+    #module-internet-performansi
+    .performans-legend-row span {
+        color: #d1e0f5;
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+
+/* ==========================================
+   12. HARİTAYA YAKINLAŞ BUTONU
+========================================== */
+
+#module-internet-performansi .performans-action {
+    width: 100%;
+    min-height: 44px;
+    margin-top: 10px;
+    padding: 11px 14px;
+    border: 1px solid #3b82f6;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+    #module-internet-performansi .performans-action:hover {
+        background: #1d4ed8;
+        border-color: #60a5fa;
+    }
+
+    #module-internet-performansi .performans-action:active {
+        transform: scale(0.99);
+    }
+
+    #module-internet-performansi
+    .performans-action:focus-visible {
+        outline: 3px solid #93c5fd;
+        outline-offset: 2px;
+    }
+
+
+/* ==========================================
+   13. LEAFLET POPUP TASARIMI
+========================================== */
+
+.performans-popup {
+    min-width: 200px;
+    max-width: 290px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    color: #334155;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+    .performans-popup strong {
+        display: block;
+        margin-bottom: 12px;
+        padding-bottom: 9px;
+        border-bottom: 1px solid #e2e8f0;
+        color: #0f172a;
+        font-size: 15px;
+        font-weight: 700;
+    }
+
+    .performans-popup > div {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding: 5px 0;
+        border-bottom: 1px solid #f1f5f9;
+    }
+
+        .performans-popup > div b {
+            color: #1d4ed8;
+            font-weight: 700;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+    .performans-popup small {
+        display: block;
+        margin-top: 12px;
+        padding: 9px;
+        border-radius: 6px;
+        background: #f8fafc;
+        color: #64748b;
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+
+/* ==========================================
+   14. LEAFLET POPUP KAPSAYICISI
+========================================== */
+
+.leaflet-popup-content:has(.performans-popup) {
+    margin: 14px 16px;
+}
+
+.leaflet-popup-content-wrapper:has(.performans-popup) {
+    border-radius: 12px;
+}
+
+
+/* ==========================================
+   15. KAYDIRMA ÇUBUĞU
+========================================== */
+
+#module-internet-performansi {
+    scrollbar-color: #475b78 #0c172b;
+    scrollbar-width: thin;
+}
+
+    #module-internet-performansi .panel-content {
+        scrollbar-color: #475b78 #0c172b;
+        scrollbar-width: thin;
+    }
+
+        #module-internet-performansi::-webkit-scrollbar,
+        #module-internet-performansi
+        .panel-content::-webkit-scrollbar {
+            width: 7px;
+        }
+
+        #module-internet-performansi::-webkit-scrollbar-thumb,
+        #module-internet-performansi
+        .panel-content::-webkit-scrollbar-thumb {
+            background: #475b78;
+            border-radius: 8px;
+        }
+
+
+/* ==========================================
+   16. MOBİL VE DAR EKRAN UYUMU
+========================================== */
+
+@media (max-width: 768px) {
+
+    #module-internet-performansi .panel-content {
+        padding: 14px;
+    }
+
+    #module-internet-performansi
+    .performans-istatistikler {
+        grid-template-columns: 1fr;
+    }
+
+    #module-internet-performansi
+    .performans-stat:last-child {
+        grid-column: auto;
+    }
+
+    #module-internet-performansi .performans-stat {
+        padding: 12px;
+    }
+
+        #module-internet-performansi .performans-stat b {
+            font-size: 19px;
+        }
+
+    .performans-popup {
+        min-width: 170px;
+    }
+}
+
+
+/* ==========================================
+   17. ERİŞİLEBİLİRLİK
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #module-internet-performansi *,
+    #module-internet-performansi *::before,
+    #module-internet-performansi *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}

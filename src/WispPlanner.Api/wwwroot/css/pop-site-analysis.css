@@ -1,0 +1,814 @@
+﻿/* WispPlanner — POP Site Analizi */
+#popSiteWorkspace {
+    --psa-bg: #071226;
+    --psa-panel: #101e35;
+    --psa-panel2: #1b2d49;
+    --psa-border: #263a58;
+    --psa-text: #f3f7ff;
+    --psa-muted: #9eb1ce;
+    --psa-blue: #2465ed;
+    color: var(--psa-text);
+    font-family: Inter,system-ui,-apple-system,Segoe UI,sans-serif;
+    min-width: 0
+}
+
+    #popSiteWorkspace * {
+        box-sizing: border-box
+    }
+
+    #popSiteWorkspace button, #popSiteWorkspace select {
+        font: inherit
+    }
+
+    #popSiteWorkspace button {
+        cursor: pointer
+    }
+
+    #popSiteWorkspace .psa-shell {
+        display: grid;
+        grid-template-columns: minmax(290px,355px) minmax(0,1fr);
+        gap: 12px;
+        min-height: 810px;
+        height: calc(100vh - 90px);
+        max-height: 1200px;
+        background: var(--psa-bg);
+        padding: 12px
+    }
+
+    #popSiteWorkspace .psa-sidebar {
+        border: 1px solid var(--psa-border);
+        border-radius: 14px;
+        background: linear-gradient(145deg,#111f36,#0b172b);
+        overflow: auto;
+        min-height: 0;
+        scrollbar-width: thin
+    }
+
+    #popSiteWorkspace .psa-sidebar-heading {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 20px 16px;
+        border-bottom: 1px solid var(--psa-border)
+    }
+
+    #popSiteWorkspace .psa-heading-icon {
+        display: grid;
+        place-items: center;
+        width: 42px;
+        height: 42px;
+        border: 2px solid #2473ff;
+        border-radius: 50%;
+        color: #5b99ff;
+        font-size: 29px;
+        flex-shrink: 0
+    }
+
+    #popSiteWorkspace h2, #popSiteWorkspace h3, #popSiteWorkspace p {
+        margin: 0
+    }
+
+    #popSiteWorkspace h2 {
+        font-size: 20px;
+        line-height: 1.25
+    }
+
+    #popSiteWorkspace .psa-sidebar-heading p {
+        font-size: 12px;
+        color: var(--psa-muted);
+        margin-top: 6px
+    }
+
+    #popSiteWorkspace .psa-section {
+        padding: 16px;
+        border-bottom: 1px solid var(--psa-border)
+    }
+
+        #popSiteWorkspace .psa-section h3 {
+            font-size: 14px;
+            margin-bottom: 12px
+        }
+
+    #popSiteWorkspace .psa-section-subtitle {
+        margin-top: 18px
+    }
+
+    #popSiteWorkspace #psaCandidateSelect {
+        width: 100%;
+        height: 42px;
+        border: 1px solid #2b4263;
+        background: #1c2d49;
+        color: #fff;
+        border-radius: 9px;
+        padding: 0 10px;
+        font-size: 12px
+    }
+
+    #popSiteWorkspace .psa-pop-card {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        margin-top: 10px;
+        padding: 12px;
+        border-radius: 10px;
+        background: #1a2b46;
+        border: 1px solid #2b4161
+    }
+
+    #popSiteWorkspace .psa-pop-symbol {
+        display: grid;
+        place-items: center;
+        width: 58px;
+        height: 66px;
+        flex-shrink: 0;
+        background: linear-gradient(145deg,#2765d3,#113b84);
+        border-radius: 10px;
+        font-size: 31px;
+        color: #cfe3ff
+    }
+
+    #popSiteWorkspace .psa-pop-information {
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 6px
+    }
+
+        #popSiteWorkspace .psa-pop-information strong {
+            font-size: 12px;
+            line-height: 1.35
+        }
+
+        #popSiteWorkspace .psa-pop-information > span:not(.psa-status-tag) {
+            font-size: 11px;
+            color: var(--psa-muted);
+            overflow-wrap: anywhere
+        }
+
+    #popSiteWorkspace .psa-status-tag {
+        align-self: flex-start;
+        font-size: 10px;
+        background: #0d7049;
+        color: #b2ffdb;
+        border-radius: 6px;
+        padding: 4px 7px
+    }
+
+    #popSiteWorkspace .psa-help {
+        font-size: 11px;
+        line-height: 1.5;
+        color: var(--psa-muted);
+        margin-top: 10px
+    }
+
+    #popSiteWorkspace #psaAnalysisStatus[data-kind="error"] {
+        color: #ff9898
+    }
+
+    #popSiteWorkspace #psaAnalysisStatus[data-kind="warning"] {
+        color: #facc74
+    }
+
+    #popSiteWorkspace #psaAnalysisStatus[data-kind="success"] {
+        color: #5ce6b0
+    }
+
+    #popSiteWorkspace .psa-radius-group {
+        display: grid;
+        grid-template-columns: repeat(4,minmax(0,1fr));
+        gap: 7px
+    }
+
+        #popSiteWorkspace .psa-radius-group button {
+            border: 1px solid #2c4262;
+            background: #1c2e4b;
+            color: #fff;
+            border-radius: 9px;
+            padding: 11px 2px;
+            font-size: 12px;
+            white-space: nowrap
+        }
+
+            #popSiteWorkspace .psa-radius-group button.active {
+                background: #205bea;
+                border-color: #4c8bff
+            }
+
+    #popSiteWorkspace .psa-primary-button {
+        margin-top: 12px;
+        width: 100%;
+        padding: 13px;
+        border: 1px solid #397cff;
+        border-radius: 9px;
+        background: linear-gradient(180deg,#296dff,#1552d7);
+        font-size: 15px;
+        font-weight: 700;
+        color: white
+    }
+
+        #popSiteWorkspace .psa-primary-button:disabled {
+            opacity: .65;
+            cursor: wait
+        }
+
+    #popSiteWorkspace .psa-explain {
+        margin-top: 15px;
+        padding: 14px;
+        background: #162842;
+        border: 1px solid #2b405d;
+        border-radius: 10px
+    }
+
+        #popSiteWorkspace .psa-explain strong {
+            font-size: 13px;
+            color: #65a0ff
+        }
+
+        #popSiteWorkspace .psa-explain p {
+            font-size: 12px;
+            line-height: 1.6;
+            color: #d3e1f6;
+            margin-top: 6px
+        }
+
+    #popSiteWorkspace .psa-details {
+        padding: 15px;
+        border-bottom: 1px solid var(--psa-border)
+    }
+
+        #popSiteWorkspace .psa-details summary {
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer
+        }
+
+    #popSiteWorkspace .psa-elevation-grid {
+        display: grid;
+        grid-template-columns: repeat(3,minmax(0,1fr));
+        gap: 7px;
+        margin-top: 14px
+    }
+
+        #popSiteWorkspace .psa-elevation-grid > div {
+            background: #1b2d49;
+            border: 1px solid #2d4361;
+            padding: 10px 5px;
+            border-radius: 9px;
+            text-align: center;
+            min-width: 0
+        }
+
+        #popSiteWorkspace .psa-elevation-grid span {
+            display: block;
+            color: var(--psa-muted);
+            font-size: 10px;
+            margin-bottom: 6px
+        }
+
+        #popSiteWorkspace .psa-elevation-grid strong {
+            font-size: 12px
+        }
+
+    #popSiteWorkspace .psa-note {
+        font-size: 12px;
+        line-height: 1.5;
+        background: #1b2d49;
+        padding: 10px;
+        border-radius: 8px;
+        margin-top: 9px
+    }
+
+    #popSiteWorkspace .psa-main {
+        display: grid;
+        grid-template-rows: minmax(300px,1.1fr) minmax(290px,.95fr) auto;
+        gap: 12px;
+        min-height: 0;
+        min-width: 0
+    }
+
+    #popSiteWorkspace .psa-map-panel {
+        position: relative;
+        overflow: hidden;
+        border-radius: 13px;
+        border: 1px solid var(--psa-border);
+        min-height: 300px;
+        background: #15243b
+    }
+
+    #popSiteWorkspace #psaMap {
+        position: absolute;
+        inset: 0;
+        z-index: 1
+    }
+
+    #popSiteWorkspace .psa-map-tabs {
+        position: absolute;
+        top: 12px;
+        left: 56px;
+        z-index: 500;
+        display: flex;
+        gap: 3px;
+        background: #0c1a2de8;
+        border: 1px solid #31435d;
+        padding: 5px;
+        border-radius: 12px;
+        box-shadow: 0 5px 18px #0006
+    }
+
+        #popSiteWorkspace .psa-map-tabs button {
+            background: transparent;
+            color: #d6e3f6;
+            border: 0;
+            border-radius: 9px;
+            padding: 9px 12px;
+            font-size: 12px;
+            font-weight: 650;
+            white-space: nowrap
+        }
+
+            #popSiteWorkspace .psa-map-tabs button.active {
+                background: #2164eb;
+                color: #fff
+            }
+
+    #popSiteWorkspace .psa-map-layers {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        z-index: 500;
+        width: 185px;
+        background: #0b182beb;
+        border: 1px solid #31445e;
+        border-radius: 11px;
+        padding: 13px;
+        box-shadow: 0 4px 20px #0005
+    }
+
+        #popSiteWorkspace .psa-map-layers h3 {
+            font-size: 13px;
+            margin-bottom: 9px
+        }
+
+        #popSiteWorkspace .psa-map-layers label {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 12px;
+            margin: 7px 0
+        }
+
+        #popSiteWorkspace .psa-map-layers input {
+            accent-color: #2569ff
+        }
+
+        #popSiteWorkspace .psa-map-layers .psa-muted {
+            color: #8495ad
+        }
+
+    #popSiteWorkspace .psa-map-caption {
+        position: absolute;
+        bottom: 12px;
+        left: 12px;
+        z-index: 500;
+        display: flex;
+        gap: 9px;
+        align-items: center;
+        background: #0c182ce8;
+        border: 1px solid #9eb2ce;
+        border-radius: 9px;
+        padding: 9px 11px;
+        font-size: 11px;
+        pointer-events: none
+    }
+
+    #popSiteWorkspace .psa-results-panel {
+        border: 1px solid var(--psa-border);
+        border-radius: 13px;
+        background: linear-gradient(135deg,#10203a,#0c172b);
+        min-width: 0;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden
+    }
+
+    #popSiteWorkspace .psa-results-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 8px 12px;
+        border-bottom: 1px solid var(--psa-border)
+    }
+
+    #popSiteWorkspace .psa-result-tabs {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-width: 0
+    }
+
+        #popSiteWorkspace .psa-result-tabs button {
+            border: 0;
+            border-bottom: 3px solid transparent;
+            background: transparent;
+            color: #a8b9d4;
+            padding: 10px 10px 9px;
+            font-size: 13px;
+            white-space: nowrap
+        }
+
+            #popSiteWorkspace .psa-result-tabs button.active {
+                color: white;
+                border-bottom-color: #2975ff;
+                font-weight: 700
+            }
+
+    #popSiteWorkspace .psa-slider-controls {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        white-space: nowrap;
+        font-size: 11px;
+        color: var(--psa-muted)
+    }
+
+        #popSiteWorkspace .psa-slider-controls button {
+            background: #253b5b;
+            border: 1px solid #31486a;
+            border-radius: 8px;
+            color: white;
+            font-size: 23px;
+            line-height: 1;
+            width: 32px;
+            height: 32px
+        }
+
+    #popSiteWorkspace .psa-results-content {
+        padding: 15px;
+        flex: 1;
+        min-height: 0
+    }
+
+    #popSiteWorkspace .psa-scenario-track {
+        display: flex;
+        gap: 13px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: thin;
+        scrollbar-color: #49607e transparent;
+        padding: 1px 3px 9px;
+        height: 100%;
+        min-height: 230px
+    }
+
+        #popSiteWorkspace .psa-scenario-track[hidden], #popSiteWorkspace .psa-compare[hidden], #popSiteWorkspace .psa-summary[hidden] {
+            display: none
+        }
+
+    #popSiteWorkspace .psa-scenario-card {
+        flex: 0 0 clamp(270px,31%,335px);
+        min-width: 0;
+        scroll-snap-align: start;
+        text-align: left;
+        background: linear-gradient(145deg,#192c49,#0e1b30);
+        border: 1px solid #3b5478;
+        border-radius: 13px;
+        color: white;
+        padding: 13px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        min-height: 250px;
+        transition: border-color .15s,transform .15s
+    }
+
+        #popSiteWorkspace .psa-scenario-card:hover {
+            border-color: var(--scenario-color)
+        }
+
+        #popSiteWorkspace .psa-scenario-card.is-selected {
+            border: 2px solid var(--scenario-color);
+            box-shadow: inset 0 0 0 1px #ffffff12
+        }
+
+    #popSiteWorkspace .psa-card-title {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        min-width: 0
+    }
+
+        #popSiteWorkspace .psa-card-title strong {
+            font-size: 15px;
+            line-height: 1.3
+        }
+
+    #popSiteWorkspace .psa-card-icon {
+        font-size: 30px;
+        color: var(--scenario-color);
+        line-height: 1
+    }
+
+    #popSiteWorkspace .psa-card-tag {
+        font-size: 10px;
+        background: #0d8055;
+        border-radius: 20px;
+        padding: 5px 8px;
+        margin-left: auto
+    }
+
+    #popSiteWorkspace .psa-card-model {
+        background: #233954;
+        border: 1px solid #344a69;
+        border-radius: 8px;
+        padding: 10px;
+        font-size: 12px;
+        font-weight: 600;
+        min-height: 38px;
+        overflow-wrap: anywhere
+    }
+
+    #popSiteWorkspace .psa-card-stats {
+        display: grid;
+        grid-template-columns: repeat(3,minmax(0,1fr));
+        gap: 7px
+    }
+
+        #popSiteWorkspace .psa-card-stats > div {
+            background: #20334f;
+            border: 1px solid #334866;
+            border-radius: 9px;
+            padding: 8px 4px;
+            text-align: center
+        }
+
+        #popSiteWorkspace .psa-card-stats small, #popSiteWorkspace .psa-card-coverage small {
+            display: block;
+            color: #b7c7df;
+            font-size: 10px;
+            margin-bottom: 6px
+        }
+
+        #popSiteWorkspace .psa-card-stats strong {
+            font-size: 17px;
+            white-space: nowrap
+        }
+
+    #popSiteWorkspace .psa-card-coverage {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        margin-top: auto
+    }
+
+        #popSiteWorkspace .psa-card-coverage strong {
+            font-size: 16px
+        }
+
+        #popSiteWorkspace .psa-card-coverage > div:last-child {
+            text-align: right
+        }
+
+    #popSiteWorkspace .psa-progress {
+        height: 13px;
+        background: #293c58;
+        border-radius: 20px;
+        overflow: hidden
+    }
+
+        #popSiteWorkspace .psa-progress > span {
+            display: block;
+            height: 100%;
+            border-radius: 20px;
+            background: var(--scenario-color)
+        }
+
+    #popSiteWorkspace .psa-card-empty {
+        padding: 20px 6px;
+        color: #b6c7df
+    }
+
+        #popSiteWorkspace .psa-card-empty strong {
+            font-size: 14px
+        }
+
+        #popSiteWorkspace .psa-card-empty p {
+            font-size: 12px;
+            line-height: 1.6;
+            margin-top: 12px
+        }
+
+    #popSiteWorkspace .psa-results-footnote {
+        padding: 0 16px 11px;
+        color: #8fa4c0;
+        font-size: 10px
+    }
+
+    #popSiteWorkspace .psa-compare, #popSiteWorkspace .psa-summary {
+        height: 100%;
+        overflow: auto
+    }
+
+    #popSiteWorkspace .psa-comparison-table {
+        overflow-x: auto
+    }
+
+        #popSiteWorkspace .psa-comparison-table table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 480px;
+            font-size: 12px
+        }
+
+        #popSiteWorkspace .psa-comparison-table th, #popSiteWorkspace .psa-comparison-table td {
+            padding: 10px;
+            border-bottom: 1px solid #2a3f5e;
+            text-align: left
+        }
+
+        #popSiteWorkspace .psa-comparison-table th {
+            color: #a8c6f5
+        }
+
+    #popSiteWorkspace .psa-summary-card {
+        background: #1a2c48;
+        border: 1px solid #344b6c;
+        padding: 18px;
+        border-radius: 10px;
+        max-width: 600px
+    }
+
+        #popSiteWorkspace .psa-summary-card h3 {
+            font-size: 16px;
+            margin-bottom: 12px
+        }
+
+        #popSiteWorkspace .psa-summary-card p {
+            margin: 8px 0;
+            font-size: 14px
+        }
+
+        #popSiteWorkspace .psa-summary-card small {
+            font-size: 11px;
+            color: #a4b8d2
+        }
+
+    #popSiteWorkspace .psa-target-panel {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        flex-wrap: wrap;
+        border: 1px solid var(--psa-border);
+        border-radius: 10px;
+        background: #11203a;
+        padding: 10px 14px;
+        font-size: 11px;
+        color: #a9bfdc
+    }
+
+        #popSiteWorkspace .psa-target-panel strong {
+            color: #fff
+        }
+
+        #popSiteWorkspace .psa-target-panel b {
+            color: #fff
+        }
+
+@media(max-width:1200px) {
+    #popSiteWorkspace .psa-shell {
+        grid-template-columns: 290px minmax(0,1fr)
+    }
+
+    #popSiteWorkspace .psa-map-tabs button {
+        padding: 8px 7px;
+        font-size: 11px
+    }
+
+    #popSiteWorkspace .psa-scenario-card {
+        flex-basis: 280px
+    }
+
+    #popSiteWorkspace .psa-slider-controls span {
+        display: none
+    }
+}
+
+@media(max-width:850px) {
+    #popSiteWorkspace .psa-shell {
+        display: block;
+        height: auto;
+        max-height: none;
+        min-height: 0
+    }
+
+    #popSiteWorkspace .psa-sidebar {
+        margin-bottom: 12px;
+        max-height: none
+    }
+
+    #popSiteWorkspace .psa-main {
+        grid-template-rows: 400px minmax(340px,auto) auto
+    }
+
+    #popSiteWorkspace .psa-map-layers {
+        width: 155px
+    }
+
+    #popSiteWorkspace .psa-map-tabs {
+        left: 48px;
+        right: 6px;
+        overflow-x: auto;
+        max-width: calc(100% - 58px)
+    }
+
+    #popSiteWorkspace .psa-results-header {
+        flex-wrap: wrap
+    }
+
+    #popSiteWorkspace .psa-results-content {
+        min-height: 280px
+    }
+}
+
+@media(max-width:480px) {
+    #popSiteWorkspace .psa-map-layers {
+        top: auto;
+        bottom: 52px;
+        right: 8px;
+        width: 135px;
+        padding: 8px
+    }
+
+        #popSiteWorkspace .psa-map-layers label {
+            font-size: 10px
+        }
+
+    #popSiteWorkspace .psa-map-tabs button {
+        font-size: 10px;
+        padding: 7px 6px
+    }
+
+    #popSiteWorkspace .psa-scenario-card {
+        flex-basis: 90%
+    }
+
+    #popSiteWorkspace .psa-result-tabs {
+        gap: 0
+    }
+
+        #popSiteWorkspace .psa-result-tabs button {
+            font-size: 11px;
+            padding: 8px 6px
+        }
+}
+
+/* Anten kartı: yeni TX/RX satırına göre yükseklik */
+.psa-scenario-card {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* İlk satır: Azimut, Hüzme, Kazanç */
+.psa-card-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+
+    /* İkinci satır: TX ve RX */
+    .psa-card-stats.psa-power-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: 0;
+    }
+
+/* RF bina sayısı ve kapsama oranı */
+.psa-card-coverage {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* Kapsama çubuğu */
+.psa-progress {
+    display: block;
+    width: 100%;
+    height: 5px;
+    min-height: 5px;
+    margin-top: 2px;
+    background: rgba(148, 163, 184, 0.22);
+    border-radius: 999px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+    .psa-progress > span {
+        display: block;
+        height: 100%;
+        background: var(--scenario-color, #2585ff);
+        border-radius: inherit;
+    }

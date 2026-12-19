@@ -1,0 +1,357 @@
+﻿
+/* ========================================
+   WISPPLANNER - VERİ YÖNETİMİ
+======================================== */
+
+#veriYonetimiWorkspace {
+    position: absolute;
+    inset: 0;
+    overflow-y: auto;
+    background: #081524;
+    color: #f1f5f9;
+    scrollbar-color: #405575 #081524;
+}
+
+    #veriYonetimiWorkspace[hidden] {
+        display: none !important;
+    }
+
+.vy-dashboard {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-height: 100%;
+}
+
+.vy-header,
+.vy-card {
+    background: #10213a;
+    border: 1px solid #253e60;
+    border-radius: 12px;
+}
+
+.vy-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 20px;
+}
+
+.vy-header-icon {
+    display: grid;
+    place-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #163c77;
+    color: #60a5fa;
+    font-size: 26px;
+}
+
+.vy-header h1 {
+    margin: 0;
+    font-size: 21px;
+}
+
+.vy-header p {
+    margin: 6px 0 0;
+    color: #9ebbe0;
+    font-size: 12px;
+}
+
+.vy-stats {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.vy-stat {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+}
+
+    .vy-stat span {
+        color: #a9bfdc;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    .vy-stat strong {
+        color: #ffffff;
+        font-size: 26px;
+        font-weight: 700;
+        overflow-wrap: anywhere;
+        font-variant-numeric: tabular-nums;
+    }
+
+.vy-charts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.vy-chart-card {
+    padding: 18px;
+    min-width: 0;
+}
+
+.vy-card h2 {
+    margin: 0 0 18px;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.vy-chart {
+    position: relative;
+    height: 260px;
+}
+
+.vy-bottom {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(260px, 1fr);
+    gap: 16px;
+    align-items: start;
+}
+
+.vy-table-card {
+    padding: 18px;
+    min-width: 0;
+}
+
+#vyTabloAra {
+    width: 270px;
+    max-width: 100%;
+    padding: 11px 12px;
+    margin-bottom: 14px;
+    background: #172d4b;
+    border: 1px solid #304968;
+    border-radius: 7px;
+    color: #ffffff;
+    outline: none;
+}
+
+    #vyTabloAra:focus {
+        border-color: #3b82f6;
+    }
+
+.vy-table-scroll {
+    overflow-x: auto;
+}
+
+.vy-table-card table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    text-align: left;
+}
+
+.vy-table-card th {
+    background: #172d4b;
+    color: #c6d8ef;
+    padding: 13px 12px;
+    white-space: nowrap;
+}
+
+.vy-table-card td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #253e60;
+    color: #d9e6f7;
+}
+
+.vy-table-card tbody tr:hover {
+    background: #192f4e;
+}
+
+.vy-side {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.vy-actions,
+.vy-system {
+    padding: 18px;
+}
+
+#vyGeojsonExport {
+    width: 100%;
+    padding: 14px;
+    background: #2563eb;
+    border: 1px solid #3b82f6;
+    border-radius: 8px;
+    color: #ffffff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+    #vyGeojsonExport:hover:not(:disabled) {
+        background: #1d4ed8;
+    }
+
+    #vyGeojsonExport:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+    }
+
+.vy-actions p {
+    font-size: 11px;
+    color: #9ebbe0;
+    line-height: 1.6;
+}
+
+.vy-system > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid #253e60;
+    font-size: 12px;
+}
+
+    .vy-system > div:last-child {
+        border-bottom: 0;
+    }
+
+.vy-system span {
+    color: #9ebbe0;
+}
+
+.vy-system strong {
+    color: #ffffff;
+    text-align: right;
+}
+
+@media (max-width: 1200px) {
+    .vy-stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .vy-charts,
+    .vy-bottom {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .vy-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .vy-dashboard {
+        padding: 10px;
+    }
+}
+
+/* ========================================
+   ŞEMA FİLTRELERİ
+======================================== */
+
+.vy-filters {
+    margin-bottom: 14px;
+}
+
+.vy-schema-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.vy-schema-btn {
+    background: #172d4b;
+    color: #a9bfdc;
+    border: 1px solid #304968;
+    border-radius: 7px;
+    padding: 9px 13px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+    .vy-schema-btn:hover {
+        background: #21416c;
+    }
+
+    .vy-schema-btn.active {
+        background: #2563eb;
+        border-color: #3b82f6;
+        color: white;
+    }
+
+/* ========================================
+   TABLO
+======================================== */
+
+.vy-table-card {
+    overflow: hidden;
+}
+
+.vy-table-scroll {
+    max-height: 430px;
+    overflow: auto;
+}
+
+.vy-table-card th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.vy-table-card td {
+    white-space: nowrap;
+}
+
+.vy-detail-btn {
+    background: #1d4ed8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 12px;
+    cursor: pointer;
+}
+
+    .vy-detail-btn:hover {
+        background: #2563eb;
+    }
+
+/* ========================================
+   NESNE DETAYLARI
+======================================== */
+
+.vy-detail-panel {
+    padding: 20px;
+}
+
+    .vy-detail-panel[hidden] {
+        display: none !important;
+    }
+
+    .vy-detail-panel h3 {
+        margin: 0 0 16px;
+        font-size: 17px;
+        color: #60a5fa;
+        overflow-wrap: anywhere;
+    }
+
+.vy-detail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 11px 0;
+    border-bottom: 1px solid #253e60;
+    font-size: 12px;
+}
+
+    .vy-detail-row span {
+        color: #9ebbe0;
+    }
+
+    .vy-detail-row strong {
+        color: #f1f5f9;
+        text-align: right;
+        overflow-wrap: anywhere;
+    }

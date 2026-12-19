@@ -1,0 +1,1832 @@
+{
+  "archive": "Google-Network-Planner-Radiation-Patterns2.zip",
+  "file": "AS-5-20 Horizontal.csv",
+  "manufacturer": "RFElements",
+  "category": "SharedPatterns",
+  "model": "AS-5-20",
+  "polarization": "H",
+  "format": ".csv",
+  "bytes": 14619,
+  "sha256": "4f240cc5ab8e71f8cfd3de9b9d3a0b41c6baf711dab6eae3ddc880fa15aae402",
+  "pattern_id": "4f240cc5ab8e71f8cfd3de9b9d3a0b41c6baf711dab6eae3ddc880fa15aae402",
+  "sample_count": 360,
+  "value_semantics": "manufacturer_csv_gain_values_check_reference",
+  "angle_mapping": "EXPLICIT_CSV_ANGLES",
+  "quality": "EXPLICIT_ANGLE_DATA",
+  "angle_samples": [
+    {
+      "angle_deg": -179.0,
+      "azimuth_value": -8.584179535,
+      "elevation_value": -9.299933148
+    },
+    {
+      "angle_deg": -178.0,
+      "azimuth_value": -9.249255287,
+      "elevation_value": -13.159277
+    },
+    {
+      "angle_deg": -177.0,
+      "azimuth_value": -10.15606404,
+      "elevation_value": -22.05639489
+    },
+    {
+      "angle_deg": -176.0,
+      "azimuth_value": -11.34848014,
+      "elevation_value": -26.45437863
+    },
+    {
+      "angle_deg": -175.0,
+      "azimuth_value": -12.89605247,
+      "elevation_value": -20.9419251
+    },
+    {
+      "angle_deg": -174.0,
+      "azimuth_value": -14.91223752,
+      "elevation_value": -21.90174698
+    },
+    {
+      "angle_deg": -173.0,
+      "azimuth_value": -17.58507235,
+      "elevation_value": -26.46853426
+    },
+    {
+      "angle_deg": -172.0,
+      "azimuth_value": -21.17000381,
+      "elevation_value": -29.65879882
+    },
+    {
+      "angle_deg": -171.0,
+      "azimuth_value": -25.11442461,
+      "elevation_value": -26.92788316
+    },
+    {
+      "angle_deg": -170.0,
+      "azimuth_value": -24.69028871,
+      "elevation_value": -24.84615651
+    },
+    {
+      "angle_deg": -169.0,
+      "azimuth_value": -21.12760508,
+      "elevation_value": -24.79662015
+    },
+    {
+      "angle_deg": -168.0,
+      "azimuth_value": -18.29540559,
+      "elevation_value": -27.97171239
+    },
+    {
+      "angle_deg": -167.0,
+      "azimuth_value": -16.33776664,
+      "elevation_value": -33.786391
+    },
+    {
+      "angle_deg": -166.0,
+      "azimuth_value": -15.00773777,
+      "elevation_value": -28.74791742
+    },
+    {
+      "angle_deg": -165.0,
+      "azimuth_value": -14.14405683,
+      "elevation_value": -26.91786752
+    },
+    {
+      "angle_deg": -164.0,
+      "azimuth_value": -13.65350335,
+      "elevation_value": -30.16834566
+    },
+    {
+      "angle_deg": -163.0,
+      "azimuth_value": -13.48274337,
+      "elevation_value": -35.03816122
+    },
+    {
+      "angle_deg": -162.0,
+      "azimuth_value": -13.6018876,
+      "elevation_value": -29.15928304
+    },
+    {
+      "angle_deg": -161.0,
+      "azimuth_value": -13.99388288,
+      "elevation_value": -28.20709459
+    },
+    {
+      "angle_deg": -160.0,
+      "azimuth_value": -14.64353136,
+      "elevation_value": -33.26025676
+    },
+    {
+      "angle_deg": -159.0,
+      "azimuth_value": -15.51759709,
+      "elevation_value": -36.65734761
+    },
+    {
+      "angle_deg": -158.0,
+      "azimuth_value": -16.52046695,
+      "elevation_value": -28.69746248
+    },
+    {
+      "angle_deg": -157.0,
+      "azimuth_value": -17.41761367,
+      "elevation_value": -27.02789474
+    },
+    {
+      "angle_deg": -156.0,
+      "azimuth_value": -17.80220074,
+      "elevation_value": -28.51568416
+    },
+    {
+      "angle_deg": -155.0,
+      "azimuth_value": -17.35215851,
+      "elevation_value": -30.54312611
+    },
+    {
+      "angle_deg": -154.0,
+      "azimuth_value": -16.21709587,
+      "elevation_value": -29.72266118
+    },
+    {
+      "angle_deg": -153.0,
+      "azimuth_value": -14.81320037,
+      "elevation_value": -28.0303735
+    },
+    {
+      "angle_deg": -152.0,
+      "azimuth_value": -13.43907341,
+      "elevation_value": -26.59414958
+    },
+    {
+      "angle_deg": -151.0,
+      "azimuth_value": -12.22123447,
+      "elevation_value": -26.0377537
+    },
+    {
+      "angle_deg": -150.0,
+      "azimuth_value": -11.19405079,
+      "elevation_value": -27.63911981
+    },
+    {
+      "angle_deg": -149.0,
+      "azimuth_value": -10.35606773,
+      "elevation_value": -32.12457609
+    },
+    {
+      "angle_deg": -148.0,
+      "azimuth_value": -9.69459978,
+      "elevation_value": -28.88457198
+    },
+    {
+      "angle_deg": -147.0,
+      "azimuth_value": -9.19480928,
+      "elevation_value": -24.07201041
+    },
+    {
+      "angle_deg": -146.0,
+      "azimuth_value": -8.842581071,
+      "elevation_value": -22.5524762
+    },
+    {
+      "angle_deg": -145.0,
+      "azimuth_value": -8.624999316,
+      "elevation_value": -23.71155838
+    },
+    {
+      "angle_deg": -144.0,
+      "azimuth_value": -8.529879839,
+      "elevation_value": -26.75289164
+    },
+    {
+      "angle_deg": -143.0,
+      "azimuth_value": -8.544938696,
+      "elevation_value": -26.57356852
+    },
+    {
+      "angle_deg": -142.0,
+      "azimuth_value": -8.656234001,
+      "elevation_value": -23.96649789
+    },
+    {
+      "angle_deg": -141.0,
+      "azimuth_value": -8.846456222,
+      "elevation_value": -23.38948608
+    },
+    {
+      "angle_deg": -140.0,
+      "azimuth_value": -9.092755733,
+      "elevation_value": -24.67889858
+    },
+    {
+      "angle_deg": -139.0,
+      "azimuth_value": -9.364539046,
+      "elevation_value": -24.66447956
+    },
+    {
+      "angle_deg": -138.0,
+      "azimuth_value": -9.622254546,
+      "elevation_value": -21.84828253
+    },
+    {
+      "angle_deg": -137.0,
+      "azimuth_value": -9.819088419,
+      "elevation_value": -19.853481
+    },
+    {
+      "angle_deg": -136.0,
+      "azimuth_value": -9.907700653,
+      "elevation_value": -19.69953401
+    },
+    {
+      "angle_deg": -135.0,
+      "azimuth_value": -9.851919413,
+      "elevation_value": -21.6321465
+    },
+    {
+      "angle_deg": -134.0,
+      "azimuth_value": -9.638501803,
+      "elevation_value": -26.17408811
+    },
+    {
+      "angle_deg": -133.0,
+      "azimuth_value": -9.281266274,
+      "elevation_value": -28.27792314
+    },
+    {
+      "angle_deg": -132.0,
+      "azimuth_value": -8.814413474,
+      "elevation_value": -23.25693344
+    },
+    {
+      "angle_deg": -131.0,
+      "azimuth_value": -8.279641284,
+      "elevation_value": -20.33494346
+    },
+    {
+      "angle_deg": -130.0,
+      "azimuth_value": -7.716719256,
+      "elevation_value": -19.26698191
+    },
+    {
+      "angle_deg": -129.0,
+      "azimuth_value": -7.155721705,
+      "elevation_value": -19.44303205
+    },
+    {
+      "angle_deg": -128.0,
+      "azimuth_value": -6.617703075,
+      "elevation_value": -20.53554691
+    },
+    {
+      "angle_deg": -127.0,
+      "azimuth_value": -6.115700722,
+      "elevation_value": -22.36117274
+    },
+    {
+      "angle_deg": -126.0,
+      "azimuth_value": -5.656781538,
+      "elevation_value": -24.67779235
+    },
+    {
+      "angle_deg": -125.0,
+      "azimuth_value": -5.24388671,
+      "elevation_value": -25.97343018
+    },
+    {
+      "angle_deg": -124.0,
+      "azimuth_value": -4.877231655,
+      "elevation_value": -23.82212171
+    },
+    {
+      "angle_deg": -123.0,
+      "azimuth_value": -4.555279712,
+      "elevation_value": -20.4679345
+    },
+    {
+      "angle_deg": -122.0,
+      "azimuth_value": -4.275386291,
+      "elevation_value": -17.8026833
+    },
+    {
+      "angle_deg": -121.0,
+      "azimuth_value": -4.034212104,
+      "elevation_value": -16.02834984
+    },
+    {
+      "angle_deg": -120.0,
+      "azimuth_value": -3.827983545,
+      "elevation_value": -15.06307016
+    },
+    {
+      "angle_deg": -119.0,
+      "azimuth_value": -3.652656234,
+      "elevation_value": -14.84270823
+    },
+    {
+      "angle_deg": -118.0,
+      "azimuth_value": -3.504020273,
+      "elevation_value": -15.35215762
+    },
+    {
+      "angle_deg": -117.0,
+      "azimuth_value": -3.377193576,
+      "elevation_value": -16.63141547
+    },
+    {
+      "angle_deg": -116.0,
+      "azimuth_value": -3.268866096,
+      "elevation_value": -18.75983012
+    },
+    {
+      "angle_deg": -115.0,
+      "azimuth_value": -3.174263172,
+      "elevation_value": -21.61684236
+    },
+    {
+      "angle_deg": -114.0,
+      "azimuth_value": -3.089149775,
+      "elevation_value": -23.49267867
+    },
+    {
+      "angle_deg": -113.0,
+      "azimuth_value": -3.009440022,
+      "elevation_value": -21.8317274
+    },
+    {
+      "angle_deg": -112.0,
+      "azimuth_value": -2.931273233,
+      "elevation_value": -19.09297251
+    },
+    {
+      "angle_deg": -111.0,
+      "azimuth_value": -2.851095429,
+      "elevation_value": -16.94447965
+    },
+    {
+      "angle_deg": -110.0,
+      "azimuth_value": -2.765481559,
+      "elevation_value": -15.43639745
+    },
+    {
+      "angle_deg": -109.0,
+      "azimuth_value": -2.672236498,
+      "elevation_value": -14.40122276
+    },
+    {
+      "angle_deg": -108.0,
+      "azimuth_value": -2.568914202,
+      "elevation_value": -13.69310515
+    },
+    {
+      "angle_deg": -107.0,
+      "azimuth_value": -2.453892241,
+      "elevation_value": -13.19982712
+    },
+    {
+      "angle_deg": -106.0,
+      "azimuth_value": -2.326114316,
+      "elevation_value": -12.83574073
+    },
+    {
+      "angle_deg": -105.0,
+      "azimuth_value": -2.185069422,
+      "elevation_value": -12.53838907
+    },
+    {
+      "angle_deg": -104.0,
+      "azimuth_value": -2.030743357,
+      "elevation_value": -12.26730872
+    },
+    {
+      "angle_deg": -103.0,
+      "azimuth_value": -1.863547784,
+      "elevation_value": -12.00243822
+    },
+    {
+      "angle_deg": -102.0,
+      "azimuth_value": -1.684234288,
+      "elevation_value": -11.73982578
+    },
+    {
+      "angle_deg": -101.0,
+      "azimuth_value": -1.493801797,
+      "elevation_value": -11.48563569
+    },
+    {
+      "angle_deg": -100.0,
+      "azimuth_value": -1.293405231,
+      "elevation_value": -11.25039289
+    },
+    {
+      "angle_deg": -99.0,
+      "azimuth_value": -1.084271742,
+      "elevation_value": -11.04497371
+    },
+    {
+      "angle_deg": -98.0,
+      "azimuth_value": -0.867628868,
+      "elevation_value": -10.8786661
+    },
+    {
+      "angle_deg": -97.0,
+      "azimuth_value": -0.64464679,
+      "elevation_value": -10.75880343
+    },
+    {
+      "angle_deg": -96.0,
+      "azimuth_value": -0.416395061,
+      "elevation_value": -10.6912772
+    },
+    {
+      "angle_deg": -95.0,
+      "azimuth_value": -0.183812824,
+      "elevation_value": -10.68138995
+    },
+    {
+      "angle_deg": -94.0,
+      "azimuth_value": 0.052309304,
+      "elevation_value": -10.73453089
+    },
+    {
+      "angle_deg": -93.0,
+      "azimuth_value": 0.291337865,
+      "elevation_value": -10.85780918
+    },
+    {
+      "angle_deg": -92.0,
+      "azimuth_value": 0.532797912,
+      "elevation_value": -11.05929329
+    },
+    {
+      "angle_deg": -91.0,
+      "azimuth_value": 0.776369078,
+      "elevation_value": -11.34932947
+    },
+    {
+      "angle_deg": -90.0,
+      "azimuth_value": 1.021878,
+      "elevation_value": -11.74025828
+    },
+    {
+      "angle_deg": -89.0,
+      "azimuth_value": 1.268854446,
+      "elevation_value": -12.2453827
+    },
+    {
+      "angle_deg": -88.0,
+      "azimuth_value": 1.518171219,
+      "elevation_value": -12.87671897
+    },
+    {
+      "angle_deg": -87.0,
+      "azimuth_value": 1.769676523,
+      "elevation_value": -13.63635996
+    },
+    {
+      "angle_deg": -86.0,
+      "azimuth_value": 2.023672622,
+      "elevation_value": -14.49822171
+    },
+    {
+      "angle_deg": -85.0,
+      "azimuth_value": 2.280548869,
+      "elevation_value": -15.36798226
+    },
+    {
+      "angle_deg": -84.0,
+      "azimuth_value": 2.540767711,
+      "elevation_value": -16.0276749
+    },
+    {
+      "angle_deg": -83.0,
+      "azimuth_value": 2.804849997,
+      "elevation_value": -16.1538232
+    },
+    {
+      "angle_deg": -82.0,
+      "azimuth_value": 3.07335944,
+      "elevation_value": -15.55724267
+    },
+    {
+      "angle_deg": -81.0,
+      "azimuth_value": 3.346886118,
+      "elevation_value": -14.40970852
+    },
+    {
+      "angle_deg": -80.0,
+      "azimuth_value": 3.626029,
+      "elevation_value": -13.05967387
+    },
+    {
+      "angle_deg": -79.0,
+      "azimuth_value": 3.911377578,
+      "elevation_value": -11.76849644
+    },
+    {
+      "angle_deg": -78.0,
+      "azimuth_value": 4.203492893,
+      "elevation_value": -10.67018127
+    },
+    {
+      "angle_deg": -77.0,
+      "azimuth_value": 4.502888348,
+      "elevation_value": -9.826120348
+    },
+    {
+      "angle_deg": -76.0,
+      "azimuth_value": 4.810010918,
+      "elevation_value": -9.268882047
+    },
+    {
+      "angle_deg": -75.0,
+      "azimuth_value": 5.125223449,
+      "elevation_value": -9.023744589
+    },
+    {
+      "angle_deg": -74.0,
+      "azimuth_value": 5.448788835,
+      "elevation_value": -9.116585967
+    },
+    {
+      "angle_deg": -73.0,
+      "azimuth_value": 5.780856857,
+      "elevation_value": -9.570992432
+    },
+    {
+      "angle_deg": -72.0,
+      "azimuth_value": 6.121454374,
+      "elevation_value": -10.38639767
+    },
+    {
+      "angle_deg": -71.0,
+      "azimuth_value": 6.470479425,
+      "elevation_value": -11.4626798
+    },
+    {
+      "angle_deg": -70.0,
+      "azimuth_value": 6.827699521,
+      "elevation_value": -12.43193772
+    },
+    {
+      "angle_deg": -69.0,
+      "azimuth_value": 7.192853187,
+      "elevation_value": -12.62327488
+    },
+    {
+      "angle_deg": -68.0,
+      "azimuth_value": 7.565212587,
+      "elevation_value": -11.79499345
+    },
+    {
+      "angle_deg": -67.0,
+      "azimuth_value": 7.944330545,
+      "elevation_value": -10.57384632
+    },
+    {
+      "angle_deg": -66.0,
+      "azimuth_value": 8.329516383,
+      "elevation_value": -9.620781045
+    },
+    {
+      "angle_deg": -65.0,
+      "azimuth_value": 8.719995349,
+      "elevation_value": -9.278335479
+    },
+    {
+      "angle_deg": -64.0,
+      "azimuth_value": 9.114924438,
+      "elevation_value": -9.767798209
+    },
+    {
+      "angle_deg": -63.0,
+      "azimuth_value": 9.513408386,
+      "elevation_value": -11.39625389
+    },
+    {
+      "angle_deg": -62.0,
+      "azimuth_value": 9.914539013,
+      "elevation_value": -14.76961179
+    },
+    {
+      "angle_deg": -61.0,
+      "azimuth_value": 10.31728301,
+      "elevation_value": -19.44767576
+    },
+    {
+      "angle_deg": -60.0,
+      "azimuth_value": 10.72073022,
+      "elevation_value": -15.5161242
+    },
+    {
+      "angle_deg": -59.0,
+      "azimuth_value": 11.12391677,
+      "elevation_value": -10.44763237
+    },
+    {
+      "angle_deg": -58.0,
+      "azimuth_value": 11.52588872,
+      "elevation_value": -7.383743948
+    },
+    {
+      "angle_deg": -57.0,
+      "azimuth_value": 11.9257092,
+      "elevation_value": -5.617129356
+    },
+    {
+      "angle_deg": -56.0,
+      "azimuth_value": 12.32246374,
+      "elevation_value": -4.744292732
+    },
+    {
+      "angle_deg": -55.0,
+      "azimuth_value": 12.71526434,
+      "elevation_value": -4.496631571
+    },
+    {
+      "angle_deg": -54.0,
+      "azimuth_value": 13.10325231,
+      "elevation_value": -4.610553056
+    },
+    {
+      "angle_deg": -53.0,
+      "azimuth_value": 13.48560033,
+      "elevation_value": -4.832073193
+    },
+    {
+      "angle_deg": -52.0,
+      "azimuth_value": 13.8615139,
+      "elevation_value": -5.085536393
+    },
+    {
+      "angle_deg": -51.0,
+      "azimuth_value": 14.23023246,
+      "elevation_value": -5.609373644
+    },
+    {
+      "angle_deg": -50.0,
+      "azimuth_value": 14.59103037,
+      "elevation_value": -6.858073729
+    },
+    {
+      "angle_deg": -49.0,
+      "azimuth_value": 14.94321785,
+      "elevation_value": -9.285225806
+    },
+    {
+      "angle_deg": -48.0,
+      "azimuth_value": 15.28603367,
+      "elevation_value": -12.0439168
+    },
+    {
+      "angle_deg": -47.0,
+      "azimuth_value": 15.61903402,
+      "elevation_value": -10.3284604
+    },
+    {
+      "angle_deg": -46.0,
+      "azimuth_value": 15.94158293,
+      "elevation_value": -6.904581339
+    },
+    {
+      "angle_deg": -45.0,
+      "azimuth_value": 16.25314697,
+      "elevation_value": -4.982469883
+    },
+    {
+      "angle_deg": -44.0,
+      "azimuth_value": 16.5532363,
+      "elevation_value": -4.692463375
+    },
+    {
+      "angle_deg": -43.0,
+      "azimuth_value": 16.84140693,
+      "elevation_value": -6.044992504
+    },
+    {
+      "angle_deg": -42.0,
+      "azimuth_value": 17.11726309,
+      "elevation_value": -9.204922511
+    },
+    {
+      "angle_deg": -41.0,
+      "azimuth_value": 17.38045974,
+      "elevation_value": -13.14627653
+    },
+    {
+      "angle_deg": -40.0,
+      "azimuth_value": 17.63070512,
+      "elevation_value": -12.93128239
+    },
+    {
+      "angle_deg": -39.0,
+      "azimuth_value": 17.86776315,
+      "elevation_value": -11.86712028
+    },
+    {
+      "angle_deg": -38.0,
+      "azimuth_value": 18.0914557,
+      "elevation_value": -13.70543322
+    },
+    {
+      "angle_deg": -37.0,
+      "azimuth_value": 18.30166451,
+      "elevation_value": -19.05326523
+    },
+    {
+      "angle_deg": -36.0,
+      "azimuth_value": 18.49833262,
+      "elevation_value": -15.55030846
+    },
+    {
+      "angle_deg": -35.0,
+      "azimuth_value": 18.68146522,
+      "elevation_value": -10.58430473
+    },
+    {
+      "angle_deg": -34.0,
+      "azimuth_value": 18.85126848,
+      "elevation_value": -7.923227856
+    },
+    {
+      "angle_deg": -33.0,
+      "azimuth_value": 19.00762014,
+      "elevation_value": -5.689238921
+    },
+    {
+      "angle_deg": -32.0,
+      "azimuth_value": 19.15085221,
+      "elevation_value": -3.580658509
+    },
+    {
+      "angle_deg": -31.0,
+      "azimuth_value": 19.2812215,
+      "elevation_value": -2.479102697
+    },
+    {
+      "angle_deg": -30.0,
+      "azimuth_value": 19.39904402,
+      "elevation_value": -3.246770243
+    },
+    {
+      "angle_deg": -29.0,
+      "azimuth_value": 19.5046928,
+      "elevation_value": -7.148145546
+    },
+    {
+      "angle_deg": -28.0,
+      "azimuth_value": 19.59859549,
+      "elevation_value": -15.5720746
+    },
+    {
+      "angle_deg": -27.0,
+      "azimuth_value": 19.68123192,
+      "elevation_value": -7.91171755
+    },
+    {
+      "angle_deg": -26.0,
+      "azimuth_value": 19.75313184,
+      "elevation_value": -4.764767349
+    },
+    {
+      "angle_deg": -25.0,
+      "azimuth_value": 19.81487271,
+      "elevation_value": -6.516543487
+    },
+    {
+      "angle_deg": -24.0,
+      "azimuth_value": 19.86707757,
+      "elevation_value": -14.16235884
+    },
+    {
+      "angle_deg": -23.0,
+      "azimuth_value": 19.91039095,
+      "elevation_value": -6.394436646
+    },
+    {
+      "angle_deg": -22.0,
+      "azimuth_value": 19.94556103,
+      "elevation_value": -2.052988928
+    },
+    {
+      "angle_deg": -21.0,
+      "azimuth_value": 19.97344899,
+      "elevation_value": -2.455911111
+    },
+    {
+      "angle_deg": -20.0,
+      "azimuth_value": 19.9946115,
+      "elevation_value": -8.835898375
+    },
+    {
+      "angle_deg": -19.0,
+      "azimuth_value": 20.00994632,
+      "elevation_value": -6.705712442
+    },
+    {
+      "angle_deg": -18.0,
+      "azimuth_value": 20.02027705,
+      "elevation_value": -0.114708575
+    },
+    {
+      "angle_deg": -17.0,
+      "azimuth_value": 20.02643387,
+      "elevation_value": 1.041767419
+    },
+    {
+      "angle_deg": -16.0,
+      "azimuth_value": 20.02924033,
+      "elevation_value": -2.367870104
+    },
+    {
+      "angle_deg": -15.0,
+      "azimuth_value": 20.0294979,
+      "elevation_value": -9.615821208
+    },
+    {
+      "angle_deg": -14.0,
+      "azimuth_value": 20.02796868,
+      "elevation_value": -1.759428032
+    },
+    {
+      "angle_deg": -13.0,
+      "azimuth_value": 20.02535705,
+      "elevation_value": 0.105768398
+    },
+    {
+      "angle_deg": -12.0,
+      "azimuth_value": 20.02229133,
+      "elevation_value": -4.648671522
+    },
+    {
+      "angle_deg": -11.0,
+      "azimuth_value": 20.01930661,
+      "elevation_value": -6.84579761
+    },
+    {
+      "angle_deg": -10.0,
+      "azimuth_value": 20.01658695,
+      "elevation_value": 1.839183704
+    },
+    {
+      "angle_deg": -9.0,
+      "azimuth_value": 20.01486876,
+      "elevation_value": 3.048195984
+    },
+    {
+      "angle_deg": -8.0,
+      "azimuth_value": 20.01411054,
+      "elevation_value": -1.92678964
+    },
+    {
+      "angle_deg": -7.0,
+      "azimuth_value": 20.01436132,
+      "elevation_value": 0.31774511
+    },
+    {
+      "angle_deg": -6.0,
+      "azimuth_value": 20.01554723,
+      "elevation_value": 6.849065527
+    },
+    {
+      "angle_deg": -5.0,
+      "azimuth_value": 20.01748287,
+      "elevation_value": 7.543820982
+    },
+    {
+      "angle_deg": -4.0,
+      "azimuth_value": 20.01988773,
+      "elevation_value": 0.059358199
+    },
+    {
+      "angle_deg": -3.0,
+      "azimuth_value": 20.02240688,
+      "elevation_value": 7.1046925
+    },
+    {
+      "angle_deg": -2.0,
+      "azimuth_value": 20.02463418,
+      "elevation_value": 15.41075832
+    },
+    {
+      "angle_deg": -1.0,
+      "azimuth_value": 20.02613686,
+      "elevation_value": 18.96967772
+    },
+    {
+      "angle_deg": 0.0,
+      "azimuth_value": 20.02647939,
+      "elevation_value": 20.02647939
+    },
+    {
+      "angle_deg": 1.0,
+      "azimuth_value": 20.02518817,
+      "elevation_value": 18.96706883
+    },
+    {
+      "angle_deg": 2.0,
+      "azimuth_value": 20.02197834,
+      "elevation_value": 15.4020082
+    },
+    {
+      "angle_deg": 3.0,
+      "azimuth_value": 20.01647827,
+      "elevation_value": 7.06543733
+    },
+    {
+      "angle_deg": 4.0,
+      "azimuth_value": 20.00842175,
+      "elevation_value": 0.100873034
+    },
+    {
+      "angle_deg": 5.0,
+      "azimuth_value": 19.99760892,
+      "elevation_value": 7.580641648
+    },
+    {
+      "angle_deg": 6.0,
+      "azimuth_value": 19.983906,
+      "elevation_value": 6.884159718
+    },
+    {
+      "angle_deg": 7.0,
+      "azimuth_value": 19.96724047,
+      "elevation_value": 0.316600976
+    },
+    {
+      "angle_deg": 8.0,
+      "azimuth_value": 19.94759228,
+      "elevation_value": -2.14839532
+    },
+    {
+      "angle_deg": 9.0,
+      "azimuth_value": 19.9249821,
+      "elevation_value": 2.987369667
+    },
+    {
+      "angle_deg": 10.0,
+      "azimuth_value": 19.8994574,
+      "elevation_value": 1.843448498
+    },
+    {
+      "angle_deg": 11.0,
+      "azimuth_value": 19.87130562,
+      "elevation_value": -6.946855957
+    },
+    {
+      "angle_deg": 12.0,
+      "azimuth_value": 19.84009766,
+      "elevation_value": -6.076085892
+    },
+    {
+      "angle_deg": 13.0,
+      "azimuth_value": 19.80615575,
+      "elevation_value": -0.866981876
+    },
+    {
+      "angle_deg": 14.0,
+      "azimuth_value": 19.76948766,
+      "elevation_value": -3.235355721
+    },
+    {
+      "angle_deg": 15.0,
+      "azimuth_value": 19.7300637,
+      "elevation_value": -11.17151004
+    },
+    {
+      "angle_deg": 16.0,
+      "azimuth_value": 19.68780895,
+      "elevation_value": -1.58078673
+    },
+    {
+      "angle_deg": 17.0,
+      "azimuth_value": 19.64259831,
+      "elevation_value": 1.416793479
+    },
+    {
+      "angle_deg": 18.0,
+      "azimuth_value": 19.59425404,
+      "elevation_value": -0.028934087
+    },
+    {
+      "angle_deg": 19.0,
+      "azimuth_value": 19.54254573,
+      "elevation_value": -7.387830945
+    },
+    {
+      "angle_deg": 20.0,
+      "azimuth_value": 19.48719196,
+      "elevation_value": -9.12541915
+    },
+    {
+      "angle_deg": 21.0,
+      "azimuth_value": 19.42786346,
+      "elevation_value": -2.367043777
+    },
+    {
+      "angle_deg": 22.0,
+      "azimuth_value": 19.36416246,
+      "elevation_value": -2.085094023
+    },
+    {
+      "angle_deg": 23.0,
+      "azimuth_value": 19.29575869,
+      "elevation_value": -6.75716193
+    },
+    {
+      "angle_deg": 24.0,
+      "azimuth_value": 19.22218329,
+      "elevation_value": -15.14526341
+    },
+    {
+      "angle_deg": 25.0,
+      "azimuth_value": 19.14290916,
+      "elevation_value": -6.494115227
+    },
+    {
+      "angle_deg": 26.0,
+      "azimuth_value": 19.05746722,
+      "elevation_value": -4.834126332
+    },
+    {
+      "angle_deg": 27.0,
+      "azimuth_value": 18.96534358,
+      "elevation_value": -8.101270699
+    },
+    {
+      "angle_deg": 28.0,
+      "azimuth_value": 18.86601156,
+      "elevation_value": -15.44625358
+    },
+    {
+      "angle_deg": 29.0,
+      "azimuth_value": 18.75893717,
+      "elevation_value": -7.397603077
+    },
+    {
+      "angle_deg": 30.0,
+      "azimuth_value": 18.64358483,
+      "elevation_value": -3.761425592
+    },
+    {
+      "angle_deg": 31.0,
+      "azimuth_value": 18.51942323,
+      "elevation_value": -3.231806592
+    },
+    {
+      "angle_deg": 32.0,
+      "azimuth_value": 18.38593135,
+      "elevation_value": -4.490589094
+    },
+    {
+      "angle_deg": 33.0,
+      "azimuth_value": 18.24260453,
+      "elevation_value": -6.387007816
+    },
+    {
+      "angle_deg": 34.0,
+      "azimuth_value": 18.08896032,
+      "elevation_value": -7.982165243
+    },
+    {
+      "angle_deg": 35.0,
+      "azimuth_value": 17.92435279,
+      "elevation_value": -10.19853752
+    },
+    {
+      "angle_deg": 36.0,
+      "azimuth_value": 17.74877473,
+      "elevation_value": -15.17755632
+    },
+    {
+      "angle_deg": 37.0,
+      "azimuth_value": 17.56160108,
+      "elevation_value": -19.27359835
+    },
+    {
+      "angle_deg": 38.0,
+      "azimuth_value": 17.36249233,
+      "elevation_value": -13.62772477
+    },
+    {
+      "angle_deg": 39.0,
+      "azimuth_value": 17.15115221,
+      "elevation_value": -11.87639777
+    },
+    {
+      "angle_deg": 40.0,
+      "azimuth_value": 16.92733014,
+      "elevation_value": -13.1374359
+    },
+    {
+      "angle_deg": 41.0,
+      "azimuth_value": 16.6908228,
+      "elevation_value": -13.00228872
+    },
+    {
+      "angle_deg": 42.0,
+      "azimuth_value": 16.44147477,
+      "elevation_value": -8.772145528
+    },
+    {
+      "angle_deg": 43.0,
+      "azimuth_value": 16.17917838,
+      "elevation_value": -5.696160253
+    },
+    {
+      "angle_deg": 44.0,
+      "azimuth_value": 15.90387272,
+      "elevation_value": -4.477771599
+    },
+    {
+      "angle_deg": 45.0,
+      "azimuth_value": 15.61554201,
+      "elevation_value": -4.927773726
+    },
+    {
+      "angle_deg": 46.0,
+      "azimuth_value": 15.31421322,
+      "elevation_value": -7.073039855
+    },
+    {
+      "angle_deg": 47.0,
+      "azimuth_value": 14.99995327,
+      "elevation_value": -10.81987609
+    },
+    {
+      "angle_deg": 48.0,
+      "azimuth_value": 14.6728656,
+      "elevation_value": -12.35944947
+    },
+    {
+      "angle_deg": 49.0,
+      "azimuth_value": 14.33319335,
+      "elevation_value": -9.291949595
+    },
+    {
+      "angle_deg": 50.0,
+      "azimuth_value": 13.98082714,
+      "elevation_value": -6.962147737
+    },
+    {
+      "angle_deg": 51.0,
+      "azimuth_value": 13.61612426,
+      "elevation_value": -5.916674124
+    },
+    {
+      "angle_deg": 52.0,
+      "azimuth_value": 13.23929542,
+      "elevation_value": -5.617588984
+    },
+    {
+      "angle_deg": 53.0,
+      "azimuth_value": 12.85056853,
+      "elevation_value": -5.520736391
+    },
+    {
+      "angle_deg": 54.0,
+      "azimuth_value": 12.45018539,
+      "elevation_value": -5.309713501
+    },
+    {
+      "angle_deg": 55.0,
+      "azimuth_value": 12.03839881,
+      "elevation_value": -5.088141624
+    },
+    {
+      "angle_deg": 56.0,
+      "azimuth_value": 11.61547039,
+      "elevation_value": -5.189529095
+    },
+    {
+      "angle_deg": 57.0,
+      "azimuth_value": 11.18166913,
+      "elevation_value": -5.918574008
+    },
+    {
+      "angle_deg": 58.0,
+      "azimuth_value": 10.73727089,
+      "elevation_value": -7.543875579
+    },
+    {
+      "angle_deg": 59.0,
+      "azimuth_value": 10.28255885,
+      "elevation_value": -10.45856021
+    },
+    {
+      "angle_deg": 60.0,
+      "azimuth_value": 9.817825033,
+      "elevation_value": -15.5651848
+    },
+    {
+      "angle_deg": 61.0,
+      "azimuth_value": 9.343372884,
+      "elevation_value": -22.79765383
+    },
+    {
+      "angle_deg": 62.0,
+      "azimuth_value": 8.859520934,
+      "elevation_value": -17.45837336
+    },
+    {
+      "angle_deg": 63.0,
+      "azimuth_value": 8.366542215,
+      "elevation_value": -13.25792988
+    },
+    {
+      "angle_deg": 64.0,
+      "azimuth_value": 7.864901593,
+      "elevation_value": -11.39953909
+    },
+    {
+      "angle_deg": 65.0,
+      "azimuth_value": 7.354959203,
+      "elevation_value": -10.90316325
+    },
+    {
+      "angle_deg": 66.0,
+      "azimuth_value": 6.837150078,
+      "elevation_value": -11.36795106
+    },
+    {
+      "angle_deg": 67.0,
+      "azimuth_value": 6.311956578,
+      "elevation_value": -12.51166503
+    },
+    {
+      "angle_deg": 68.0,
+      "azimuth_value": 5.7799169,
+      "elevation_value": -13.80186198
+    },
+    {
+      "angle_deg": 69.0,
+      "azimuth_value": 5.24163395,
+      "elevation_value": -14.20507083
+    },
+    {
+      "angle_deg": 70.0,
+      "azimuth_value": 4.697691448,
+      "elevation_value": -13.24012113
+    },
+    {
+      "angle_deg": 71.0,
+      "azimuth_value": 4.148981707,
+      "elevation_value": -11.74804673
+    },
+    {
+      "angle_deg": 72.0,
+      "azimuth_value": 3.596309104,
+      "elevation_value": -10.46358359
+    },
+    {
+      "angle_deg": 73.0,
+      "azimuth_value": 3.040624163,
+      "elevation_value": -9.600804941
+    },
+    {
+      "angle_deg": 74.0,
+      "azimuth_value": 2.482983903,
+      "elevation_value": -9.16769038
+    },
+    {
+      "angle_deg": 75.0,
+      "azimuth_value": 1.924557374,
+      "elevation_value": -9.127108998
+    },
+    {
+      "angle_deg": 76.0,
+      "azimuth_value": 1.366629331,
+      "elevation_value": -9.441091611
+    },
+    {
+      "angle_deg": 77.0,
+      "azimuth_value": 0.810601589,
+      "elevation_value": -10.07801595
+    },
+    {
+      "angle_deg": 78.0,
+      "azimuth_value": 0.257991649,
+      "elevation_value": -11.00815817
+    },
+    {
+      "angle_deg": 79.0,
+      "azimuth_value": -0.289571748,
+      "elevation_value": -12.18936733
+    },
+    {
+      "angle_deg": 80.0,
+      "azimuth_value": -0.830356323,
+      "elevation_value": -13.53511314
+    },
+    {
+      "angle_deg": 81.0,
+      "azimuth_value": -1.362537245,
+      "elevation_value": -14.85675807
+    },
+    {
+      "angle_deg": 82.0,
+      "azimuth_value": -1.884211172,
+      "elevation_value": -15.8219975
+    },
+    {
+      "angle_deg": 83.0,
+      "azimuth_value": -2.393412906,
+      "elevation_value": -16.09703745
+    },
+    {
+      "angle_deg": 84.0,
+      "azimuth_value": -2.888133994,
+      "elevation_value": -15.67179512
+    },
+    {
+      "angle_deg": 85.0,
+      "azimuth_value": -3.366342585,
+      "elevation_value": -14.85674099
+    },
+    {
+      "angle_deg": 86.0,
+      "azimuth_value": -3.826003901,
+      "elevation_value": -13.95662613
+    },
+    {
+      "angle_deg": 87.0,
+      "azimuth_value": -4.265101056,
+      "elevation_value": -13.13066405
+    },
+    {
+      "angle_deg": 88.0,
+      "azimuth_value": -4.681656537,
+      "elevation_value": -12.43380224
+    },
+    {
+      "angle_deg": 89.0,
+      "azimuth_value": -5.073755429,
+      "elevation_value": -11.87303216
+    },
+    {
+      "angle_deg": 90.0,
+      "azimuth_value": -5.439309134,
+      "elevation_value": -11.43773294
+    },
+    {
+      "angle_deg": 91.0,
+      "azimuth_value": -5.777337519,
+      "elevation_value": -11.11200072
+    },
+    {
+      "angle_deg": 92.0,
+      "azimuth_value": -6.08585311,
+      "elevation_value": -10.88023183
+    },
+    {
+      "angle_deg": 93.0,
+      "azimuth_value": -6.363535349,
+      "elevation_value": -10.72822524
+    },
+    {
+      "angle_deg": 94.0,
+      "azimuth_value": -6.609344861,
+      "elevation_value": -10.64362731
+    },
+    {
+      "angle_deg": 95.0,
+      "azimuth_value": -6.822597264,
+      "elevation_value": -10.61598247
+    },
+    {
+      "angle_deg": 96.0,
+      "azimuth_value": -7.003041958,
+      "elevation_value": -10.63537119
+    },
+    {
+      "angle_deg": 97.0,
+      "azimuth_value": -7.150938443,
+      "elevation_value": -10.69335387
+    },
+    {
+      "angle_deg": 98.0,
+      "azimuth_value": -7.267120857,
+      "elevation_value": -10.7817317
+    },
+    {
+      "angle_deg": 99.0,
+      "azimuth_value": -7.353041273,
+      "elevation_value": -10.89268165
+    },
+    {
+      "angle_deg": 100.0,
+      "azimuth_value": -7.410784094,
+      "elevation_value": -11.01917317
+    },
+    {
+      "angle_deg": 101.0,
+      "azimuth_value": -7.443047604,
+      "elevation_value": -11.15611251
+    },
+    {
+      "angle_deg": 102.0,
+      "azimuth_value": -7.45309349,
+      "elevation_value": -11.30231965
+    },
+    {
+      "angle_deg": 103.0,
+      "azimuth_value": -7.444669872,
+      "elevation_value": -11.46315924
+    },
+    {
+      "angle_deg": 104.0,
+      "azimuth_value": -7.421916954,
+      "elevation_value": -11.65331173
+    },
+    {
+      "angle_deg": 105.0,
+      "azimuth_value": -7.389266188,
+      "elevation_value": -11.89904924
+    },
+    {
+      "angle_deg": 106.0,
+      "azimuth_value": -7.351343584,
+      "elevation_value": -12.23971083
+    },
+    {
+      "angle_deg": 107.0,
+      "azimuth_value": -7.312886088,
+      "elevation_value": -12.72873753
+    },
+    {
+      "angle_deg": 108.0,
+      "azimuth_value": -7.278677262,
+      "elevation_value": -13.43572575
+    },
+    {
+      "angle_deg": 109.0,
+      "azimuth_value": -7.253505777,
+      "elevation_value": -14.44991214
+    },
+    {
+      "angle_deg": 110.0,
+      "azimuth_value": -7.242147861,
+      "elevation_value": -15.88493243
+    },
+    {
+      "angle_deg": 111.0,
+      "azimuth_value": -7.249595197,
+      "elevation_value": -17.86511706
+    },
+    {
+      "angle_deg": 112.0,
+      "azimuth_value": -7.280262543,
+      "elevation_value": -20.36040258
+    },
+    {
+      "angle_deg": 113.0,
+      "azimuth_value": -7.339201559,
+      "elevation_value": -22.30539676
+    },
+    {
+      "angle_deg": 114.0,
+      "azimuth_value": -7.431426617,
+      "elevation_value": -21.43148218
+    },
+    {
+      "angle_deg": 115.0,
+      "azimuth_value": -7.562190802,
+      "elevation_value": -18.95551581
+    },
+    {
+      "angle_deg": 116.0,
+      "azimuth_value": -7.737105599,
+      "elevation_value": -16.84932019
+    },
+    {
+      "angle_deg": 117.0,
+      "azimuth_value": -7.962292368,
+      "elevation_value": -15.49357114
+    },
+    {
+      "angle_deg": 118.0,
+      "azimuth_value": -8.245372552,
+      "elevation_value": -14.86579571
+    },
+    {
+      "angle_deg": 119.0,
+      "azimuth_value": -8.592462176,
+      "elevation_value": -14.9310439
+    },
+    {
+      "angle_deg": 120.0,
+      "azimuth_value": -9.013519025,
+      "elevation_value": -15.69497907
+    },
+    {
+      "angle_deg": 121.0,
+      "azimuth_value": -9.519339626,
+      "elevation_value": -17.20719234
+    },
+    {
+      "angle_deg": 122.0,
+      "azimuth_value": -10.12306187,
+      "elevation_value": -19.54587114
+    },
+    {
+      "angle_deg": 123.0,
+      "azimuth_value": -10.84101398,
+      "elevation_value": -22.70794982
+    },
+    {
+      "angle_deg": 124.0,
+      "azimuth_value": -11.69389509,
+      "elevation_value": -25.88365696
+    },
+    {
+      "angle_deg": 125.0,
+      "azimuth_value": -12.70836949,
+      "elevation_value": -26.44348949
+    },
+    {
+      "angle_deg": 126.0,
+      "azimuth_value": -13.91897155,
+      "elevation_value": -24.54282865
+    },
+    {
+      "angle_deg": 127.0,
+      "azimuth_value": -15.36926686,
+      "elevation_value": -22.47374159
+    },
+    {
+      "angle_deg": 128.0,
+      "azimuth_value": -17.1069701,
+      "elevation_value": -20.89664405
+    },
+    {
+      "angle_deg": 129.0,
+      "azimuth_value": -19.14943095,
+      "elevation_value": -20.03812503
+    },
+    {
+      "angle_deg": 130.0,
+      "azimuth_value": -21.32800344,
+      "elevation_value": -20.17774147
+    },
+    {
+      "angle_deg": 131.0,
+      "azimuth_value": -22.86137094,
+      "elevation_value": -21.75076191
+    },
+    {
+      "angle_deg": 132.0,
+      "azimuth_value": -22.56093921,
+      "elevation_value": -25.60678357
+    },
+    {
+      "angle_deg": 133.0,
+      "azimuth_value": -20.82438636,
+      "elevation_value": -30.73838063
+    },
+    {
+      "angle_deg": 134.0,
+      "azimuth_value": -18.86306311,
+      "elevation_value": -25.55632789
+    },
+    {
+      "angle_deg": 135.0,
+      "azimuth_value": -17.16483284,
+      "elevation_value": -21.56349617
+    },
+    {
+      "angle_deg": 136.0,
+      "azimuth_value": -15.79870095,
+      "elevation_value": -20.18919254
+    },
+    {
+      "angle_deg": 137.0,
+      "azimuth_value": -14.73487956,
+      "elevation_value": -20.80384299
+    },
+    {
+      "angle_deg": 138.0,
+      "azimuth_value": -13.93445031,
+      "elevation_value": -23.12345981
+    },
+    {
+      "angle_deg": 139.0,
+      "azimuth_value": -13.36722499,
+      "elevation_value": -25.61315795
+    },
+    {
+      "angle_deg": 140.0,
+      "azimuth_value": -13.01346046,
+      "elevation_value": -25.15323464
+    },
+    {
+      "angle_deg": 141.0,
+      "azimuth_value": -12.86275983,
+      "elevation_value": -24.34698249
+    },
+    {
+      "angle_deg": 142.0,
+      "azimuth_value": -12.91315001,
+      "elevation_value": -25.61499864
+    },
+    {
+      "angle_deg": 143.0,
+      "azimuth_value": -13.17102424,
+      "elevation_value": -28.53974741
+    },
+    {
+      "angle_deg": 144.0,
+      "azimuth_value": -13.65226552,
+      "elevation_value": -27.41620365
+    },
+    {
+      "angle_deg": 145.0,
+      "azimuth_value": -14.38507042,
+      "elevation_value": -24.4384566
+    },
+    {
+      "angle_deg": 146.0,
+      "azimuth_value": -15.41528437,
+      "elevation_value": -23.73570309
+    },
+    {
+      "angle_deg": 147.0,
+      "azimuth_value": -16.81821125,
+      "elevation_value": -25.55955321
+    },
+    {
+      "angle_deg": 148.0,
+      "azimuth_value": -18.71816773,
+      "elevation_value": -29.67198024
+    },
+    {
+      "angle_deg": 149.0,
+      "azimuth_value": -21.32356465,
+      "elevation_value": -30.89457164
+    },
+    {
+      "angle_deg": 150.0,
+      "azimuth_value": -24.89662928,
+      "elevation_value": -28.27773129
+    },
+    {
+      "angle_deg": 151.0,
+      "azimuth_value": -28.44641229,
+      "elevation_value": -27.1725757
+    },
+    {
+      "angle_deg": 152.0,
+      "azimuth_value": -26.82144164,
+      "elevation_value": -27.28268398
+    },
+    {
+      "angle_deg": 153.0,
+      "azimuth_value": -22.99210721,
+      "elevation_value": -28.38336685
+    },
+    {
+      "angle_deg": 154.0,
+      "azimuth_value": -20.08539184,
+      "elevation_value": -31.25837388
+    },
+    {
+      "angle_deg": 155.0,
+      "azimuth_value": -18.02986708,
+      "elevation_value": -32.85448281
+    },
+    {
+      "angle_deg": 156.0,
+      "azimuth_value": -16.58116296,
+      "elevation_value": -28.90937368
+    },
+    {
+      "angle_deg": 157.0,
+      "azimuth_value": -15.59121414,
+      "elevation_value": -27.36997959
+    },
+    {
+      "angle_deg": 158.0,
+      "azimuth_value": -14.98099499,
+      "elevation_value": -30.13994392
+    },
+    {
+      "angle_deg": 159.0,
+      "azimuth_value": -14.70894417,
+      "elevation_value": -43.33924837
+    },
+    {
+      "angle_deg": 160.0,
+      "azimuth_value": -14.7668964,
+      "elevation_value": -31.5592755
+    },
+    {
+      "angle_deg": 161.0,
+      "azimuth_value": -15.17033556,
+      "elevation_value": -28.02451278
+    },
+    {
+      "angle_deg": 162.0,
+      "azimuth_value": -15.9664187,
+      "elevation_value": -29.954309
+    },
+    {
+      "angle_deg": 163.0,
+      "azimuth_value": -17.24841309,
+      "elevation_value": -32.87953285
+    },
+    {
+      "angle_deg": 164.0,
+      "azimuth_value": -19.1874211,
+      "elevation_value": -28.2098581
+    },
+    {
+      "angle_deg": 165.0,
+      "azimuth_value": -22.06722248,
+      "elevation_value": -26.93906469
+    },
+    {
+      "angle_deg": 166.0,
+      "azimuth_value": -25.83068497,
+      "elevation_value": -30.59245695
+    },
+    {
+      "angle_deg": 167.0,
+      "azimuth_value": -26.12646388,
+      "elevation_value": -32.87944798
+    },
+    {
+      "angle_deg": 168.0,
+      "azimuth_value": -21.80298721,
+      "elevation_value": -26.88442571
+    },
+    {
+      "angle_deg": 169.0,
+      "azimuth_value": -18.07210885,
+      "elevation_value": -25.10120309
+    },
+    {
+      "angle_deg": 170.0,
+      "azimuth_value": -15.32266737,
+      "elevation_value": -25.64103085
+    },
+    {
+      "angle_deg": 171.0,
+      "azimuth_value": -13.24601426,
+      "elevation_value": -26.65408313
+    },
+    {
+      "angle_deg": 172.0,
+      "azimuth_value": -11.64441425,
+      "elevation_value": -28.52302883
+    },
+    {
+      "angle_deg": 173.0,
+      "azimuth_value": -10.40070366,
+      "elevation_value": -27.03238392
+    },
+    {
+      "angle_deg": 174.0,
+      "azimuth_value": -9.443945659,
+      "elevation_value": -21.98253819
+    },
+    {
+      "angle_deg": 175.0,
+      "azimuth_value": -8.729649721,
+      "elevation_value": -20.63396699
+    },
+    {
+      "angle_deg": 176.0,
+      "azimuth_value": -8.229553987,
+      "elevation_value": -25.92344067
+    },
+    {
+      "angle_deg": 177.0,
+      "azimuth_value": -7.926205602,
+      "elevation_value": -22.21482854
+    },
+    {
+      "angle_deg": 178.0,
+      "azimuth_value": -7.810064203,
+      "elevation_value": -13.10748922
+    },
+    {
+      "angle_deg": 179.0,
+      "azimuth_value": -7.878069588,
+      "elevation_value": -9.254927735
+    },
+    {
+      "angle_deg": 180.0,
+      "azimuth_value": -8.132899539,
+      "elevation_value": -8.132899539
+    }
+  ],
+  "technical_specs": {
+    "Manufacturer": "RF elements s.r.o.",
+    "Model Name": "AS-5-20",
+    "Acquisition Frequency (MHz)": "5500",
+    "Frequency Start (MHz)": "5150",
+    "Frequency End (MHz)": "5850",
+    "Nominal Gain (dBi)": "20",
+    "Beamwidth (Degrees)": "100",
+    "Electrical Downtilt (Degrees)": "0",
+    "Electrical Downtilt (Min)": "0",
+    "Electrical Downtilt (Max)": "1",
+    "Polarization": "HORIZONTAL",
+    "Description": "20 dBi Patch Array Sector Antenna"
+  }
+}

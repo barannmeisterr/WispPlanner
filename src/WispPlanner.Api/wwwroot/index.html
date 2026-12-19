@@ -1,0 +1,1514 @@
+﻿
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>WispPlanner | GIS Platform</title>
+
+
+    <link rel="icon"
+          type="image/png"
+          href="/images/wispplanner.png">
+
+
+    <!-- LEAFLET CSS -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- ANA UYGULAMA CSS -->
+    <link rel="stylesheet" href="/css/site.css">
+
+    <!-- POP KEŞFİ CSS -->
+    <link rel="stylesheet" href="/css/pop.css">
+
+    <!-- POP SITE ANALİZİ CSS -->
+    <link rel="stylesheet"
+          href="/css/pop-site-analysis.css">
+
+    <!-- İNTERNET PERFORMANS ANALİZİ CSS -->
+    <link rel="stylesheet"
+          href="/css/internet-performansi.css">
+
+    <!-- VERİ YÖNETİMİ CSS -->
+    <link rel="stylesheet"
+          href="/css/veri-yonetimi.css">
+
+    <link rel="stylesheet" href="/css/hakkinda.css">
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- =====================================
+             ÜST ARAÇ ÇUBUĞU
+        ====================================== -->
+
+        <header class="topbar">
+
+            <div class="brand">
+
+                <span class="brand-icon">◉</span>
+
+                <span>WispPlanner</span>
+
+                <span class="brand-subtitle">
+                    GIS Platform
+                </span>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <span class="system-status">
+                    ● Sistem Aktif
+                </span>
+
+                <span class="version">
+                    v1.0
+                </span>
+
+            </div>
+
+        </header>
+
+
+        <!-- =====================================
+             ANA ÇALIŞMA ALANI
+        ====================================== -->
+
+        <div class="workspace" id="workspace">
+
+
+            <!-- =====================================
+                 SOL NAVİGASYON MENÜSÜ
+            ====================================== -->
+
+            <nav class="navigation" id="navigation">
+
+                <!-- GENEL -->
+
+                <div class="nav-section-title">
+                    GENEL
+                </div>
+
+                <button type="button"
+                        class="nav-item active"
+                        data-module="adres">
+
+                    <span>⌖</span>
+                    Adres Arama
+
+                </button>
+
+                <button type="button"
+                        class="nav-item"
+                        data-module="internet-performansi">
+
+                    <span>◉</span>
+                    İnternet Performans Analizi
+
+                </button>
+
+             
+
+
+                <!-- AĞ PLANLAMA -->
+
+                <div class="nav-section-title">
+                    AĞ PLANLAMA
+                </div>
+
+                <button type="button"
+                        class="nav-item"
+                        data-module="pop">
+
+                    <span>◉</span>
+                    POP Keşfi ve Pop Aday Listesi
+
+                </button>
+
+                <button type="button"
+                        class="nav-item"
+                        data-module="kapsama">
+
+                    <span>◎</span>
+                    POP Site Analizi
+
+                </button>
+
+               
+
+
+                <!-- SAHA OPERASYONLARI -->
+
+                
+
+
+                <!-- SİSTEM -->
+
+                <div class="nav-section-title">
+                    SİSTEM
+                </div>
+
+                <button type="button"
+                        class="nav-item"
+                        data-module="veri-yonetimi">
+
+                    <span>▣</span>
+                    Veri Yönetimi
+
+                </button>
+
+                <button type="button"
+                        class="nav-item"
+                        data-module="hakkinda">
+                    <span>ⓘ</span>
+                    Hakkında
+                </button>
+
+            </nav>
+
+
+            <!-- =====================================
+                 SOL MODÜL ARAÇ PANELİ
+            ====================================== -->
+
+            <aside class="tool-panel" id="toolPanel">
+
+
+                <!-- =================================
+                     ADRES ARAMA MODÜLÜ
+                ================================== -->
+
+                <section class="module-panel active"
+                         id="module-adres">
+
+                    <div class="panel-header">
+
+                        <h2>Adres Arama</h2>
+
+                        <p>Coğrafi adres sorgulama</p>
+
+                    </div>
+
+                    <div class="panel-content">
+
+                        <!-- İL -->
+
+                        <label for="ilSelect">
+                            İl
+                        </label>
+
+                        <select id="ilSelect">
+
+                            <option value="">
+                                İl seçiniz
+                            </option>
+
+                        </select>
+
+
+                        <!-- İLÇE -->
+
+                        <label for="ilceSelect">
+                            İlçe
+                        </label>
+
+                        <select id="ilceSelect" disabled>
+
+                            <option value="">
+                                İlçe seçiniz
+                            </option>
+
+                        </select>
+
+
+                        <!-- MAHALLE -->
+
+                        <label for="mahalleSelect">
+                            Mahalle
+                        </label>
+
+                        <select id="mahalleSelect" disabled>
+
+                            <option value="">
+                                Mahalle seçiniz
+                            </option>
+
+                        </select>
+
+
+                        <!-- YOL -->
+
+                        <label for="yolSelect">
+                            Yol
+                        </label>
+
+                        <select id="yolSelect" disabled>
+
+                            <option value="">
+                                Yol seçiniz
+                            </option>
+
+                        </select>
+
+
+                        <!-- BİNA -->
+
+                        <label for="binaSelect">
+                            Bina
+                        </label>
+
+                        <select id="binaSelect" disabled>
+
+                            <option value="">
+                                Bina seçiniz
+                            </option>
+
+                        </select>
+
+
+                        <!-- ADRES BİLGİLERİ -->
+
+                        <div class="info-card">
+
+                            <h3>Adres Bilgileri</h3>
+
+                            <p id="status">
+                                Veriler yükleniyor...
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- =================================
+                     İNTERNET PERFORMANS ANALİZİ
+                ================================== -->
+
+                <section class="module-panel"
+                         id="module-internet-performansi">
+
+                    <div class="panel-header">
+
+                        <h2>İnternet Performans Analizi</h2>
+
+                        <p>
+                            Mahalle bazlı bağlantı performansı
+                        </p>
+
+                    </div>
+
+                    <div class="panel-content internet-performansi-panel">
+
+                        <label for="performansIlceSelect">
+                            İlçe
+                        </label>
+
+                        <select id="performansIlceSelect">
+
+                            <option value="">
+                                Tüm İlçeler
+                            </option>
+
+                        </select>
+
+
+                        <label for="performansMetrikSelect">
+                            Haritada gösterilecek metrik
+                        </label>
+
+                        <select id="performansMetrikSelect">
+
+                            <option value="downloadMbps">
+                                Download (Mbps)
+                            </option>
+
+                            <option value="uploadMbps">
+                                Upload (Mbps)
+                            </option>
+
+                            <option value="latencyMs">
+                                Ping (ms)
+                            </option>
+
+                        </select>
+
+
+                        <label class="performans-check">
+
+                            <input type="checkbox"
+                                   id="performansKatmanAktif"
+                                   checked>
+
+                            Mahalle performans katmanını göster
+
+                        </label>
+
+
+                        <div id="performansDurum"
+                             class="performans-durum"
+                             role="status">
+
+                            Modül açıldığında veriler yüklenecek.
+
+                        </div>
+
+
+                        <div id="performansIstatistikler"
+                             class="performans-istatistikler">
+                        </div>
+
+
+                        <div class="performans-section-title">
+                            Performans renk skalası
+                        </div>
+
+                        <div id="performansRenkSkalasi"></div>
+
+
+                        <button type="button"
+                                id="performansHaritayaSigdir"
+                                class="performans-action">
+
+                            Mahallelere Yakınlaş
+
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+                <!-- =================================
+                     DİĞER MODÜLLER
+                ================================== -->
+
+                <section class="module-panel"
+                         id="module-placeholder">
+
+                    <div class="panel-header">
+
+                        <h2 id="placeholder-title">
+                            Modül
+                        </h2>
+
+                        <p>
+                            WispPlanner çalışma alanı
+                        </p>
+
+                    </div>
+
+                    <div class="panel-content">
+
+                        <div class="empty-state">
+
+                            <div class="empty-icon">
+                                ⚙
+                            </div>
+
+                            <h3>
+                                Geliştirme Aşamasında
+                            </h3>
+
+                            <p>
+                                Bu modül sonraki geliştirme
+                                aşamalarında kullanıma
+                                açılacaktır.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </aside>
+
+
+            <!-- =====================================
+                 ANA HARİTA VE MODÜL ÇALIŞMA ALANLARI
+            ====================================== -->
+
+            <main class="map-container"
+                  id="mainWorkspace">
+
+
+                <!-- =================================
+         VARSAYILAN HARİTA
+    ================================== -->
+
+                <div id="defaultMapWorkspace">
+
+                    <div class="map-toolbar">
+
+                        <span id="active-module-title">
+                            Adres Arama
+                        </span>
+
+                        <button type="button"
+                                id="resetMapBtn"
+                                title="Haritayı sıfırla">
+
+                            Haritayı Sıfırla
+
+                        </button>
+
+                    </div>
+
+                    <div id="map"></div>
+
+                </div>
+
+
+                <!-- =================================
+         POP KEŞFİ
+    ================================== -->
+
+                <div id="popWorkspace" hidden>
+
+                    <!--
+            POP Keşfi arayüzü
+            pop.js tarafından oluşturulur.
+        -->
+
+                </div>
+
+
+                <!-- =================================
+         POP SITE ANALİZİ
+    ================================== -->
+
+                <div id="popSiteWorkspace" hidden>
+
+                    <!--
+            POP Site Analizi arayüzü
+            pop-site-analysis.js
+            tarafından oluşturulur.
+        -->
+
+                </div>
+
+
+                <!-- =====================================
+         VERİ YÖNETİMİ DASHBOARD
+    ====================================== -->
+
+                <div id="veriYonetimiWorkspace" hidden>
+
+                    <div class="vy-dashboard">
+
+
+                        <!-- ===========================
+                 DASHBOARD BAŞLIĞI
+            ============================ -->
+
+                        <header class="vy-header">
+
+                            <div class="vy-header-icon">
+                                ▰
+                            </div>
+
+                            <div>
+
+                                <h1>Veri Yönetimi</h1>
+
+                                <p>
+                                    WispPlanner PostgreSQL ve
+                                    PostGIS verilerini görüntüleyin,
+                                    inceleyin ve analiz edin.
+                                </p>
+
+                            </div>
+
+                        </header>
+
+
+                        <!-- ===========================
+                 İSTATİSTİK KARTLARI
+            ============================ -->
+
+                        <section class="vy-stats">
+
+
+                            <!-- TOPLAM TABLO -->
+
+                            <article class="vy-card vy-stat">
+
+                                <span>
+                                    Toplam Tablo
+                                </span>
+
+                                <strong id="vyToplamTablo">
+                                    —
+                                </strong>
+
+                            </article>
+
+
+                            <!-- COĞRAFİ NESNE -->
+
+                            <article class="vy-card vy-stat">
+
+                                <span>
+                                    Coğrafi Nesne
+                                </span>
+
+                                <strong id="vyCografiTablo">
+                                    —
+                                </strong>
+
+                            </article>
+
+
+                            <!-- VERİ BOYUTU -->
+
+                            <article class="vy-card vy-stat">
+
+                                <span>
+                                    Listelenen Veri Boyutu
+                                </span>
+
+                                <strong id="vyVeritabaniBoyutu">
+                                    —
+                                </strong>
+
+                            </article>
+
+
+                            <!-- TOPLAM KAYIT -->
+
+                            <article class="vy-card vy-stat">
+
+                                <span>
+                                    Tahmini Toplam Kayıt
+                                </span>
+
+                                <strong id="vyToplamKayit">
+                                    —
+                                </strong>
+
+                            </article>
+
+
+                            <!-- SON ANALİZ -->
+
+                            <article class="vy-card vy-stat">
+
+                                <span>
+                                    Son Analiz
+                                </span>
+
+                                <strong id="vySonGuncelleme">
+                                    —
+                                </strong>
+
+                            </article>
+
+                        </section>
+
+
+                        <!-- ===========================
+                 GRAFİKLER
+            ============================ -->
+
+                        <section class="vy-charts">
+
+
+                            <!-- VERİ DAĞILIMI -->
+
+                            <article class="vy-card vy-chart-card">
+
+                                <h2>
+                                    Veri Dağılımı (Kayıt Sayısı)
+                                </h2>
+
+                                <div class="vy-chart">
+
+                                    <canvas id="vyDagilimGrafigi">
+                                    </canvas>
+
+                                </div>
+
+                            </article>
+
+
+                            <!-- DİSK KULLANIMI -->
+
+                            <article class="vy-card vy-chart-card">
+
+                                <h2>
+                                    Tablolara Göre Veri Büyüklüğü
+                                </h2>
+
+                                <div class="vy-chart">
+
+                                    <canvas id="vyBoyutGrafigi">
+                                    </canvas>
+
+                                </div>
+
+                            </article>
+
+                        </section>
+
+
+                        <!-- ===========================
+                 ALT BÖLÜM
+            ============================ -->
+
+                        <section class="vy-bottom">
+
+
+                            <!-- =======================
+                     VERİ TABLOLARI
+                ======================== -->
+
+                            <article class="vy-card vy-table-card">
+
+                                <h2>
+                                    Veri Tabloları
+                                </h2>
+
+
+                                <!-- ŞEMA FİLTRELERİ -->
+
+                                <div class="vy-filters">
+
+                                    <div class="vy-schema-buttons">
+
+                                        <button type="button"
+                                                class="vy-schema-btn active"
+                                                data-schema="all">
+
+                                            Tüm Şemalar
+
+                                        </button>
+
+                                        <button type="button"
+                                                class="vy-schema-btn"
+                                                data-schema="public">
+
+                                            public
+
+                                        </button>
+
+                                        <button type="button"
+                                                class="vy-schema-btn"
+                                                data-schema="terrain">
+
+                                            terrain
+
+                                        </button>
+
+                                        <button type="button"
+                                                class="vy-schema-btn"
+                                                data-schema="antenna_library">
+
+                                            antenna_library
+
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+
+                                <!-- TABLO ARAMA -->
+
+                                <input id="vyTabloAra"
+                                       type="search"
+                                       placeholder="Şema veya tablo adı ile ara..."
+                                       autocomplete="off">
+
+
+                                <!-- TABLO LİSTESİ -->
+
+                                <div class="vy-table-scroll">
+
+                                    <table>
+
+                                        <thead>
+
+                                            <tr>
+
+                                                <th>Şema</th>
+
+                                                <th>Nesne Adı</th>
+
+                                                <th>Tür</th>
+
+                                                <th>Kayıt</th>
+
+                                                <th>Boyut</th>
+
+                                                <th>Geometri / Raster</th>
+
+                                                <th>SRID</th>
+
+                                                <th>Sütun</th>
+
+                                                <th>İndeks</th>
+
+                                                <th>İşlem</th>
+
+                                            </tr>
+
+                                        </thead>
+
+
+                                        <tbody id="vyTabloGovdesi">
+
+                                            <tr>
+
+                                                <td colspan="10">
+
+                                                    Veriler henüz yüklenmedi.
+
+                                                </td>
+
+                                            </tr>
+
+                                        </tbody>
+
+                                    </table>
+
+                                </div>
+
+                            </article>
+
+
+                            <!-- =======================
+                     SAĞ PANEL
+                ======================== -->
+
+                            <aside class="vy-side">
+
+
+                                <!-- HIZLI İŞLEMLER -->
+
+                                <article class="vy-card vy-actions">
+
+                                    <h2>
+                                        ⚡ Hızlı İşlemler
+                                    </h2>
+
+
+                                    <button id="vyGeojsonExport"
+                                            type="button"
+                                            disabled>
+
+                                        ↓ Dışa Aktar (GeoJSON)
+
+                                    </button>
+
+
+                                    <p>
+                                        GeoJSON dışa aktarma
+                                        özelliği backend API
+                                        tamamlandığında
+                                        etkinleştirilecek.
+                                    </p>
+
+                                </article>
+
+
+                                <!-- SİSTEM BİLGİLERİ -->
+
+                                <article class="vy-card vy-system">
+
+                                    <h2>
+                                        ▣ Sistem Bilgileri
+                                    </h2>
+
+                                    <div>
+                                        <span>Veritabanı</span>
+                                        <strong>wisp_planner</strong>
+                                    </div>
+
+                                    <div>
+
+                                        <span>
+                                            Veritabanı Motoru
+                                        </span>
+
+                                        <strong>
+                                            PostgreSQL 18
+                                        </strong>
+
+                                    </div>
+
+
+                                    <div>
+
+                                        <span>
+                                            Coğrafi altyapı
+                                        </span>
+
+                                        <strong>
+                                            PostGIS
+                                        </strong>
+
+                                    </div>
+
+
+                                    <div>
+
+                                        <span>
+                                            API durumu
+                                        </span>
+
+                                        <strong id="vyApiDurumu">
+                                            Bağlantı bekleniyor
+                                        </strong>
+
+                                    </div>
+
+                                </article>
+
+                            </aside>
+
+                        </section>
+
+
+                        <!-- ===========================
+                 NESNE DETAY PANELİ
+            ============================ -->
+
+                        <section id="vyDetailPanel"
+                                 class="vy-card vy-detail-panel"
+                                 hidden>
+                        </section>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- =====================================================
+         WISPPLANNER - HAKKINDA SAYFASI
+    ===================================================== -->
+
+                <div id="hakkindaWorkspace" hidden>
+
+                    <div class="about-container">
+
+                        <!-- =============================================
+         SAYFA BAŞLIĞI
+    ============================================== -->
+
+                        <header class="about-page-header">
+
+                            <div class="about-page-header-icon">
+                                ⓘ
+                            </div>
+
+                            <div class="about-page-header-text">
+
+                                <h1>Hakkında</h1>
+
+                                <p>
+                                    WispPlanner yazılımı hakkında bilgiler
+                                </p>
+
+                            </div>
+
+                        </header>
+
+
+                        <!-- =============================================
+         YAZILIM TANITIM BANNER
+    ============================================== -->
+                        <!-- WISPPLANNER TANITIM BANNER -->
+
+                        <section class="about-hero-banner">
+
+                            <img src="/images/wispplanner-banner.png"
+                                 alt="WispPlanner - Kablosuz İnternet Altyapısı Planlama ve Coğrafi Analiz Platformu"
+                                 class="about-banner-image"
+                                 draggable="false">
+
+                        </section>
+
+
+
+                        <!-- =============================================
+         YAZILIM HAKKINDA + TEMEL ÖZELLİKLER
+    ============================================== -->
+
+                        <div class="about-main-grid">
+
+
+                            <!-- YAZILIM HAKKINDA -->
+
+                            <section class="about-card">
+
+                                <div class="about-card-header">
+
+                                    <span class="about-card-icon">
+                                        ⓘ
+                                    </span>
+
+                                    <h3>
+                                        Yazılım Hakkında
+                                    </h3>
+
+                                </div>
+
+                                <div class="about-description">
+
+                                    <p>
+                                        <strong>WispPlanner</strong>,
+                                        kablosuz internet servis
+                                        sağlayıcılarının (WISP)
+                                        ağ planlama, altyapı keşfi
+                                        ve coğrafi analiz süreçlerini
+                                        desteklemek amacıyla
+                                        geliştirilmiş bir yazılım
+                                        platformudur.
+                                    </p>
+
+                                    <p>
+                                        Uygulama; coğrafi konum
+                                        verilerini, bina ve adres
+                                        bilgilerini, sayısal yükseklik
+                                        modellerini ve internet
+                                        performans verilerini bir
+                                        araya getirerek ağ planlama
+                                        çalışmalarının tek bir
+                                        sistem üzerinden
+                                        yürütülmesini hedefler.
+                                    </p>
+
+                                    <p>
+                                        PostgreSQL ve PostGIS tabanlı
+                                        coğrafi veri altyapısı
+                                        sayesinde konumsal verilerin
+                                        sorgulanması, analiz edilmesi
+                                        ve harita üzerinde
+                                        görselleştirilmesi
+                                        desteklenmektedir.
+                                    </p>
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- TEMEL ÖZELLİKLER -->
+
+                            <section class="about-card">
+
+                                <div class="about-card-header">
+
+                                    <span class="about-card-icon">
+                                        ◈
+                                    </span>
+
+                                    <h3>
+                                        Temel Özellikler
+                                    </h3>
+
+                                </div>
+
+                                <div class="about-features-grid">
+
+
+                                    <!-- ADRES SORGULAMA -->
+
+                                    <div class="about-feature">
+
+                                        <div class="about-feature-icon">
+                                            ⌖
+                                        </div>
+
+                                        <div>
+
+                                            <h4>
+                                                Adres Sorgulama
+                                            </h4>
+
+                                            <p>
+                                                İl, ilçe, mahalle,
+                                                yol ve bina düzeyinde
+                                                coğrafi adres sorgulama.
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- POP KEŞFİ -->
+
+                                    <div class="about-feature">
+
+                                        <div class="about-feature-icon">
+                                            ◉
+                                        </div>
+
+                                        <div>
+
+                                            <h4>
+                                                POP Keşfi
+                                            </h4>
+
+                                            <p>
+                                                Potansiyel Point of
+                                                Presence noktalarının
+                                                belirlenmesi ve
+                                                değerlendirilmesi.
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- POP SITE ANALİZİ -->
+
+                                    <div class="about-feature">
+
+                                        <div class="about-feature-icon">
+                                            ◎
+                                        </div>
+
+                                        <div>
+
+                                            <h4>
+                                                POP Site Analizi
+                                            </h4>
+
+                                            <p>
+                                                Aday POP konumlarının
+                                                coğrafi ve çevresel
+                                                verilerle incelenmesi.
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- İNTERNET PERFORMANSI -->
+
+                                    <div class="about-feature">
+
+                                        <div class="about-feature-icon">
+                                            ▥
+                                        </div>
+
+                                        <div>
+
+                                            <h4>
+                                                İnternet Performansı
+                                            </h4>
+
+                                            <p>
+                                                Mahalle bazında internet
+                                                performans verilerinin
+                                                harita üzerinde analizi.
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- VERİ YÖNETİMİ -->
+
+                                    <div class="about-feature">
+
+                                        <div class="about-feature-icon">
+                                            ▣
+                                        </div>
+
+                                        <div>
+
+                                            <h4>
+                                                Veri Yönetimi
+                                            </h4>
+
+                                            <p>
+                                                PostgreSQL ve PostGIS
+                                                verilerinin incelenmesi,
+                                                istatistikleri ve
+                                                GeoJSON dışa aktarımı.
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- COĞRAFİ VERİ ALTYAPISI -->
+
+                                    <div class="about-feature">
+
+                                        <div class="about-feature-icon">
+                                            △
+                                        </div>
+
+                                        <div>
+
+                                            <h4>
+                                                Coğrafi Veri Altyapısı
+                                            </h4>
+
+                                            <p>
+                                                DSM, DTM ve vektör
+                                                verilerinin ağ planlama
+                                                çalışmalarında
+                                                kullanılması.
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </section>
+
+                        </div>
+
+
+                        <!-- =============================================
+         TEKNOLOJİLER + TEKNİK BİLGİLER
+    ============================================== -->
+
+                        <div class="about-secondary-grid">
+
+
+                            <!-- KULLANILAN TEKNOLOJİLER -->
+
+                            <section class="about-card">
+
+                                <div class="about-card-header">
+
+                                    <span class="about-card-icon">
+                                        ⌘
+                                    </span>
+
+                                    <h3>
+                                        Kullanılan Teknolojiler
+                                    </h3>
+
+                                </div>
+
+                                <div class="about-tech-list">
+
+                                    <span class="about-tech-tag">
+                                        C#
+                                    </span>
+
+                                    <span class="about-tech-tag">
+                                        ASP.NET Core
+                                    </span>
+
+                                    <span class="about-tech-tag">
+                                        Entity Framework Core
+                                    </span>
+
+                                    <span class="about-tech-tag">
+                                        PostgreSQL 18
+                                    </span>
+
+                                    <span class="about-tech-tag">
+                                        PostGIS
+                                    </span>
+
+                                    <span class="about-tech-tag">
+                                        JavaScript
+                                    </span>
+
+                                    <span class="about-tech-tag">
+                                        HTML5
+                                    </span>
+
+                                    <span class="about-tech-tag">
+                                        CSS3
+                                    </span>
+
+                                    <span class="about-tech-tag">
+                                        Leaflet.js
+                                    </span>
+
+                                    <span class="about-tech-tag">
+                                        Chart.js
+                                    </span>
+
+                                    <span class="about-tech-tag">
+                                        GeoJSON
+                                    </span>
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- TEKNİK BİLGİLER -->
+
+                            <section class="about-card">
+
+                                <div class="about-card-header">
+
+                                    <span class="about-card-icon">
+                                        ▤
+                                    </span>
+
+                                    <h3>
+                                        Teknik Bilgiler
+                                    </h3>
+
+                                </div>
+
+                                <div class="about-info-table">
+
+                                    <div class="about-info-row">
+
+                                        <span>
+                                            Yazılım adı
+                                        </span>
+
+                                        <strong>
+                                            WispPlanner
+                                        </strong>
+
+                                    </div>
+
+                                    <div class="about-info-row">
+
+                                        <span>
+                                            Sürüm
+                                        </span>
+
+                                        <strong>
+                                            1.0
+                                        </strong>
+
+                                    </div>
+
+                                    <div class="about-info-row">
+
+                                        <span>
+                                            Uygulama türü
+                                        </span>
+
+                                        <strong>
+                                            Web Tabanlı GIS Platformu
+                                        </strong>
+
+                                    </div>
+
+                                    <div class="about-info-row">
+
+                                        <span>
+                                            Backend
+                                        </span>
+
+                                        <strong>
+                                            ASP.NET Core / C#
+                                        </strong>
+
+                                    </div>
+
+                                    <div class="about-info-row">
+
+                                        <span>
+                                            Veritabanı
+                                        </span>
+
+                                        <strong>
+                                            PostgreSQL / PostGIS
+                                        </strong>
+
+                                    </div>
+
+                                    <div class="about-info-row">
+
+                                        <span>
+                                            Veritabanı adı
+                                        </span>
+
+                                        <strong>
+                                            wisp_planner
+                                        </strong>
+
+                                    </div>
+
+                                    <div class="about-info-row">
+
+                                        <span>
+                                            Harita altyapısı
+                                        </span>
+
+                                        <strong>
+                                            Leaflet.js
+                                        </strong>
+
+                                    </div>
+
+                                </div>
+
+                            </section>
+
+                        </div>
+
+
+                        <!-- =============================================
+         GELİŞTİRİCİ BİLGİLERİ
+    ============================================== -->
+
+                        <section class="about-card about-developer-card">
+
+                            <div class="about-card-header">
+
+                                <span class="about-card-icon">
+                                    ♙
+                                </span>
+
+                                <h3>
+                                    Geliştirici
+                                </h3>
+
+                            </div>
+
+                            <div class="about-developer-content">
+
+                                <div class="about-developer-avatar">
+                                    &lt;/&gt;
+                                </div>
+
+                                <div class="about-developer-info">
+
+                                    <h4>
+                                        Arda Baran
+                                    </h4>
+
+                                    <p>
+                                        Bilgisayar Mühendisi
+                                        <span class="about-dot">•</span>
+                                        Backend Developer
+                                    </p>
+
+                                    <span class="about-developer-project">
+                                        WispPlanner GIS Platform
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- =============================================
+         SAYFA ALT BİLGİSİ
+    ============================================== -->
+
+                        <footer class="about-footer">
+
+                            <div>
+                                <strong>
+                                    WispPlanner GIS Platform
+                                </strong>
+                            </div>
+
+                            <div>
+                                Kablosuz ağ planlama ve
+                                coğrafi veri analizi için geliştirilmiştir.
+                            </div>
+
+                            <div>
+                                © 2026 WispPlanner
+                            </div>
+
+                        </footer>
+
+                    </div>
+
+                </div>
+
+
+
+            </main>
+
+        </div>
+
+
+        <!-- =====================================
+             ALT DURUM ÇUBUĞU
+        ====================================== -->
+
+        <footer class="statusbar">
+
+            <span>
+                WispPlanner GIS
+            </span>
+
+            <span id="coordinates">
+                Koordinat: -
+            </span>
+
+            <span>
+                PostgreSQL + PostGIS
+            </span>
+
+        </footer>
+
+    </div>
+
+
+    <!-- =====================================
+         JAVASCRIPT DOSYALARI
+    ===================================== -->
+    <!-- LEAFLET -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+
+    <!-- CHART.JS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+
+
+    <!-- HARİTA -->
+    <script src="/js/map.js"></script>
+
+
+    <!-- ADRES ARAMA -->
+    <script src="/js/adres.js"></script>
+
+
+    <!-- POP KEŞFİ -->
+    <script src="/js/pop.js"></script>
+
+
+    <!-- POP SITE ANALİZİ -->
+    <script src="/js/pop-site-analysis.js"></script>
+
+
+    <!-- İNTERNET PERFORMANS ANALİZİ -->
+    <script src="/js/internet-performansi.js"></script>
+
+
+    <!-- VERİ YÖNETİMİ -->
+    <script src="/js/veri-yonetimi.js"></script>
+
+
+    <!-- ANA UYGULAMA / MENÜ YÖNETİMİ -->
+    <script src="/js/app.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+# C# source files
+*.cs linguist-language=C#
+
+# Database scripts
+*.sql linguist-detectable=false
+*.pgsql linguist-detectable=false
+*.psql linguist-detectable=false
+*.plpgsql linguist-detectable=false
+
+# Third-party antenna datasets
+AntennaLibrary/** linguist-vendored=true
+
+# Application screenshots
+screenshots/** linguist-documentation=true
+
+# Documentation
+*.md linguist-documentation=true

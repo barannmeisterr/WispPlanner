@@ -1,0 +1,6 @@
+@WispPlanner.Api_HostAddress = http://localhost:5000
+
+GET {{WispPlanner.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
