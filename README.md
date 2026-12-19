@@ -47,7 +47,7 @@ An additional computational challenge arises from the scale of the underlying ge
 To address this challenge, WispPlanner implements a shared in-memory computational architecture based on RasterGrid data structures, STRtree spatial indexing, zero-copy raster views, and CPU-based parallel processing.
 
 The platform is designed to support engineering decisions before physical field validation, reducing unnecessary field exploration and improving the efficiency of wireless infrastructure planning.
-## Authors
+## Author
 
 - [Arda Baran](https://github.com/barannmeisterr)
 
