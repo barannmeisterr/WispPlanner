@@ -1,5 +1,21 @@
 
 # WispPlanner
+
+# Antalya Integrated Geospatial Database (AIGD)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25448449.svg)](https://doi.org/10.5281/zenodo.25448449)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18.6-336791?logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-3.6.2-4169E1)
+![Dataset Version](https://img.shields.io/badge/Dataset-v1.0.0-blue)
+![Database Size](https://img.shields.io/badge/Database_Size-7.97_GiB-orange)
+![Building Records](https://img.shields.io/badge/Building_Records-1.12M-green)
+![Spatial Resolution](https://img.shields.io/badge/Spatial_Resolution-15m-success)
+
+A Large-Scale Integrated PostgreSQL/PostGIS Database for
+Geospatial Data Engineering, Terrain Analysis,
+Telecommunications, and Spatial Computing.
+
+
 WispPlanner is a Geospatial Wireless Network Planning and Optimization System designed to address complex infrastructure planning problems in the Wireless Internet Service Provider (WISP) industry through mathematical modeling, spatial data engineering, and algorithm-driven decision-making.
 
 The project originated from real-world challenges encountered during field research and regional network expansion operations, particularly the identification of suitable Point of Presence (POP) locations for Point-to-Multipoint (PTMP) wireless network deployments.
